@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="logo-titulo">
+  <title id="logo-titulo">Portafolio de Mantenimiento Predictivo</title>
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="#102A43" stroke="#486581" stroke-width="1"/>
+  <path d="M6 22 L11 22 L14 13 L17 19 L20 10 L22 16 L26 16" fill="none" stroke="#5FC4B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6 8 L26 8" stroke="#9FB3C8" stroke-width="1" stroke-dasharray="2 2"/>
+</svg>
