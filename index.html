@@ -50,14 +50,14 @@
            fetchpriority="high">
       <div class="contenedor">
         <div class="hero__cabecera">
-          <p class="hero__antetitulo">01 · Universidad Santo Tomás, sede Tunja · Gerencia de Mantenimiento</p>
+          <p class="hero__antetitulo">01 · Universidad Santo Tomás, sede Tunja · Especialización en Gerencia de Mantenimiento y Gestión de Activos · Gerencia de Mantenimiento</p>
           <img class="hero__logo" src="assets/imagenes/logo-usta-tunja.png" width="1023" height="150"
                alt="Universidad Santo Tomás, seccional Tunja">
         </div>
         <h1 id="titulo-inicio">Mantenimiento Predictivo e integración con <span>SAP&nbsp;PM</span> para la unidad de inyección P-077J</h1>
         <p class="hero__proposito">
           Desarrollo de una estrategia de Mantenimiento Predictivo para una bomba crítica de inyección de agua, integrando el análisis de modos de falla,
-          las tecnologías de monitoreo de condición y la gestión del mantenimiento mediante SAP&nbsp;PM. Una propuesta que transforma
+          las tecnologías de monitoreo de condición y la gestión del Mantenimiento mediante SAP&nbsp;PM. Una propuesta que transforma
           los datos de condición en información útil para anticipar fallas, planificar intervenciones y mejorar el desempeño del activo.
         </p>
 
@@ -67,6 +67,7 @@
           <div><dt>Asignatura</dt><dd>Gerencia de Mantenimiento</dd></div>
           <div><dt>Docente</dt><dd>Dr. Óscar Rodolfo Bohórquez Becerra</dd></div>
           <div><dt>Fecha</dt><dd>Diciembre de 2026</dd></div>
+          <div><dt>Versión</dt><dd>1.1 · 17 de diciembre de 2026</dd></div>
         </dl>
 
         <div class="hero__acciones">
@@ -84,7 +85,7 @@
         <header class="seccion__cabecera">
           <span class="seccion__numero">02 · Contexto</span>
           <h2 class="seccion__titulo" id="titulo-contexto">¿Por qué este activo?</h2>
-          <p class="entradilla">La bomba P-077J representa el 16,7&nbsp;% de la capacidad de diseño del sistema. Su exposición a diversos modos de falla y los largos tiempos de recuperación justifican priorizar su Mantenimiento Predictivo.</p>
+          <p class="entradilla">La bomba P-077J representa el 16,7&nbsp;% de la capacidad de diseño del sistema de inyección de agua. Su exposición a diversos modos de falla y los largos tiempos de recuperación justifican priorizar su Mantenimiento Predictivo.</p>
         </header>
 
         <!-- Introducción -->
@@ -107,9 +108,10 @@
               detectar la degradación antes de la falla funcional y planificar la intervención con repuestos y recursos disponibles.
             </p>
             <p>
-              El predictivo solo genera valor si sus alertas se convierten en decisiones. Por eso se integra con <strong>SAP&nbsp;PM</strong>:
-              cada condición anormal validada se registra como aviso y orden de trabajo, y cada cierre deja el modo de falla, la causa y el tiempo fuera de servicio.
-              Con esos registros se podrán calcular el MTBF, el MTTR y la disponibilidad, que hoy no están disponibles.
+              Este portafolio propone aplicar a P-077J una estrategia de <strong>Mantenimiento Predictivo integrada con SAP&nbsp;PM</strong>, el sistema EAM que ya usa la organización.
+              El monitoreo de condición detectará la degradación, y SAP&nbsp;PM convertirá cada alerta validada en un aviso y una orden de trabajo.
+              Al cerrar cada orden se registrarán el modo de falla, la causa y el tiempo fuera de servicio. Con esos registros se podrán calcular el MTBF,
+              el MTTR y la disponibilidad, indicadores que hoy no se pueden obtener.
             </p>
             <p>Este portafolio responde a la Actividad 3.1 de la asignatura Gerencia de Mantenimiento (Universidad Santo Tomás, 2026).</p>
           </div>
@@ -174,7 +176,7 @@
         <!-- Función en el proceso -->
         <div class="subseccion revelar">
           <h3>Función en el proceso</h3>
-          <p>La unidad convierte energía eléctrica en energía hidráulica: eleva el caudal y la presión del agua tratada hasta las condiciones que exigen el cabezal y los pozos inyectores.</p>
+          <p>La unidad opera en servicio continuo, las 24 horas del día y los 7 días de la semana (24/7). Convierte energía eléctrica en energía hidráulica: eleva el caudal y la presión del agua tratada hasta las condiciones que exigen el cabezal y los pozos inyectores.</p>
           <ol class="cadena" aria-label="Flujo funcional simplificado">
             <li><span>Agua tratada</span></li>
             <li><span>Bombas booster</span></li>
@@ -201,7 +203,7 @@
               <tbody>
                 <tr><th scope="row">Energía</th><td>Celda, transformador auxiliar, UPS, variador y auxiliares</td><td>No se puede accionar ni controlar el motor</td></tr>
                 <tr><th scope="row">Conversión</th><td>Motor, acople y cámara de empuje</td><td>Pérdida de transmisión de potencia o de soporte de la carga axial</td></tr>
-                <tr><th scope="row">Hidráulica</th><td>Succión, filtro, cuerpos, descarga, válvulas de retención y válvulas</td><td>Pérdida de caudal o presión; condición hidráulica anormal</td></tr>
+                <tr><th scope="row">Hidráulica</th><td>Succión, filtro, cuerpos, descarga, válvulas de retención (cheque) y válvulas</td><td>Pérdida de caudal o presión; condición hidráulica anormal</td></tr>
                 <tr><th scope="row">Monitoreo</th><td>Transmisores de presión y flujo, vibración, RTD y señales de lubricación</td><td>Pérdida de protección o disparos espurios</td></tr>
                 <tr><th scope="row">Control</th><td>PLC, variador, HMI, SCADA y comunicaciones</td><td>Pérdida de disponibilidad o de supervisión</td></tr>
               </tbody>
@@ -276,21 +278,96 @@
           <div class="dictamen">
             <div class="dictamen__cabecera">
               <span class="dictamen__nivel">Criticidad alta</span>
-              <span class="dictamen__estado">Propuesta, pendiente de validar con la matriz RAM corporativa</span>
+              <span class="dictamen__estado">Valorada preliminarmente con la matriz RAM corporativa; falta la validación formal</span>
               <span class="etiqueta etiqueta--inf">Inferencia</span>
             </div>
-            <p>La combinación de una consecuencia potencial alta con una recuperación prolongada sustenta la clasificación, aun cuando los escenarios del análisis de riesgos de proceso tengan riesgo residual aceptable. La aprobación definitiva requiere MTBF, MTTR, disponibilidad, respaldo efectivo y diferida atribuible.</p>
+            <p>La combinación de una consecuencia potencial alta con una recuperación prolongada sustenta la clasificación, aun cuando los escenarios del análisis de riesgos de proceso tengan riesgo residual aceptable. En la matriz RAM corporativa, el riesgo de una salida prolongada va de moderado a muy alto según exista o no respaldo efectivo. La aprobación definitiva requiere MTBF, MTTR, disponibilidad, respaldo demostrado y producción diferida atribuible.</p>
+          </div>
+
+          <h4>Valoración con la matriz RAM corporativa</h4>
+          <p>La organización valora sus riesgos con una matriz RAM (matriz de valoración de riesgos) de 5&nbsp;×&nbsp;5: cinco niveles de consecuencia, de A (la más grave) a E, y cinco de probabilidad, de 1 (remoto, menos de 5&nbsp;%) a 5 (altamente probable, más de 80&nbsp;%). Cada combinación cae en una de cuatro zonas de riesgo. Aquí se valora el escenario que más pesa en la criticidad: una falla que deja la unidad fuera de servicio por más de una semana.</p>
+
+          <div class="ram">
+            <figure class="ram__figura">
+              <svg class="ram__matriz" viewBox="0 0 470 356" role="img" aria-labelledby="ram-titulo ram-desc">
+                <title id="ram-titulo">Matriz RAM de 5 por 5 con la posición de P-077J</title>
+                <desc id="ram-desc">Filas de consecuencia A a E y columnas de probabilidad 1 a 5. Zona muy alta: toda la fila A, B4 y B5. Zona alta: B3, C4, C5 y D5. Zona moderada: B1, B2, C2, C3, D3, D4, E4 y E5. Zona baja: C1, D1, D2, E1, E2 y E3. P-077J está en la columna de probabilidad 4, con el escenario 1 en D4 (moderado), el escenario 2 en C4 (alto) y el escenario 3 en B4 (muy alto).</desc>
+                <g aria-hidden="true">
+                  <text class="ram__eje-titulo" transform="translate(16 160) rotate(-90)">Consecuencia</text>
+                  <text class="ram__eje" x="48" y="52">A</text><text class="ram__eje" x="48" y="108">B</text><text class="ram__eje" x="48" y="164">C</text><text class="ram__eje" x="48" y="220">D</text><text class="ram__eje" x="48" y="276">E</text>
+                  <text class="ram__eje" x="102" y="320">1</text><text class="ram__eje" x="178" y="320">2</text><text class="ram__eje" x="254" y="320">3</text><text class="ram__eje" x="330" y="320">4</text><text class="ram__eje" x="406" y="320">5</text>
+                  <text class="ram__eje-titulo" x="254" y="348">Probabilidad</text>
+
+                  <rect class="ram__celda" data-zona="ma" x="64" y="20" width="76" height="56"/><rect class="ram__celda" data-zona="ma" x="140" y="20" width="76" height="56"/><rect class="ram__celda" data-zona="ma" x="216" y="20" width="76" height="56"/><rect class="ram__celda" data-zona="ma" x="292" y="20" width="76" height="56"/><rect class="ram__celda" data-zona="ma" x="368" y="20" width="76" height="56"/>
+                  <rect class="ram__celda" data-zona="m" x="64" y="76" width="76" height="56"/><rect class="ram__celda" data-zona="m" x="140" y="76" width="76" height="56"/><rect class="ram__celda" data-zona="a" x="216" y="76" width="76" height="56"/><rect class="ram__celda" data-zona="ma" x="292" y="76" width="76" height="56"/><rect class="ram__celda" data-zona="ma" x="368" y="76" width="76" height="56"/>
+                  <rect class="ram__celda" data-zona="b" x="64" y="132" width="76" height="56"/><rect class="ram__celda" data-zona="m" x="140" y="132" width="76" height="56"/><rect class="ram__celda" data-zona="m" x="216" y="132" width="76" height="56"/><rect class="ram__celda" data-zona="a" x="292" y="132" width="76" height="56"/><rect class="ram__celda" data-zona="a" x="368" y="132" width="76" height="56"/>
+                  <rect class="ram__celda" data-zona="b" x="64" y="188" width="76" height="56"/><rect class="ram__celda" data-zona="b" x="140" y="188" width="76" height="56"/><rect class="ram__celda" data-zona="m" x="216" y="188" width="76" height="56"/><rect class="ram__celda" data-zona="m" x="292" y="188" width="76" height="56"/><rect class="ram__celda" data-zona="a" x="368" y="188" width="76" height="56"/>
+                  <rect class="ram__celda" data-zona="b" x="64" y="244" width="76" height="56"/><rect class="ram__celda" data-zona="b" x="140" y="244" width="76" height="56"/><rect class="ram__celda" data-zona="b" x="216" y="244" width="76" height="56"/><rect class="ram__celda" data-zona="m" x="292" y="244" width="76" height="56"/><rect class="ram__celda" data-zona="m" x="368" y="244" width="76" height="56"/>
+
+                  <text class="ram__codigo ram__codigo--claro" x="70" y="36">A1</text><text class="ram__codigo ram__codigo--claro" x="146" y="36">A2</text><text class="ram__codigo ram__codigo--claro" x="222" y="36">A3</text><text class="ram__codigo ram__codigo--claro" x="298" y="36">A4</text><text class="ram__codigo ram__codigo--claro" x="374" y="36">A5</text>
+                  <text class="ram__codigo" x="70" y="92">B1</text><text class="ram__codigo" x="146" y="92">B2</text><text class="ram__codigo" x="222" y="92">B3</text><text class="ram__codigo ram__codigo--claro" x="298" y="92">B4</text><text class="ram__codigo ram__codigo--claro" x="374" y="92">B5</text>
+                  <text class="ram__codigo" x="70" y="148">C1</text><text class="ram__codigo" x="146" y="148">C2</text><text class="ram__codigo" x="222" y="148">C3</text><text class="ram__codigo" x="298" y="148">C4</text><text class="ram__codigo" x="374" y="148">C5</text>
+                  <text class="ram__codigo" x="70" y="204">D1</text><text class="ram__codigo" x="146" y="204">D2</text><text class="ram__codigo" x="222" y="204">D3</text><text class="ram__codigo" x="298" y="204">D4</text><text class="ram__codigo" x="374" y="204">D5</text>
+                  <text class="ram__codigo" x="70" y="260">E1</text><text class="ram__codigo" x="146" y="260">E2</text><text class="ram__codigo" x="222" y="260">E3</text><text class="ram__codigo" x="298" y="260">E4</text><text class="ram__codigo" x="374" y="260">E5</text>
+
+                  <rect class="ram__columna" x="292" y="20" width="76" height="280"/>
+                  <g class="ram__marca"><circle cx="342" cy="111" r="13"/><text x="342" y="115">3</text></g>
+                  <g class="ram__marca"><circle cx="342" cy="167" r="13"/><text x="342" y="171">2</text></g>
+                  <g class="ram__marca"><circle cx="342" cy="223" r="13"/><text x="342" y="227">1</text></g>
+                </g>
+              </svg>
+              <figcaption>
+                <ul class="ram__leyenda" aria-label="Zonas de riesgo">
+                  <li><span data-zona="ma"></span>Muy alto</li>
+                  <li><span data-zona="a"></span>Alto</li>
+                  <li><span data-zona="m"></span>Moderado</li>
+                  <li><span data-zona="b"></span>Bajo</li>
+                </ul>
+                Los círculos numerados son los escenarios de la tabla; la columna resaltada es la probabilidad estimada.
+              </figcaption>
+            </figure>
+
+            <div class="ram__probabilidad">
+              <span class="ram__rotulo">Probabilidad estimada</span>
+              <span class="ram__nivel">Nivel 4 · Posible</span>
+              <span class="ram__rango">50&nbsp;% a 80&nbsp;% en la escala corporativa</span>
+              <p>Hubo dos salidas de más de una semana (72 días en 2025 y unos 12 días en 2026) en unos 2,3 años de operación: cerca de 0,86 eventos por año. Con una distribución de Poisson, la probabilidad de al menos una salida así en un año es de aproximadamente 58&nbsp;%.</p>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+              <p class="ram__nota">Son solo dos eventos, y la matriz no fija el horizonte de tiempo: se supone un año.</p>
+            </div>
+          </div>
+
+          <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-ram">
+            <table class="tabla tabla--ram">
+              <caption id="cap-ram">Consecuencia de una salida prolongada de P-077J según el respaldo disponible.</caption>
+              <thead>
+                <tr><th scope="col" class="col-num">Esc.</th><th scope="col">Supuesto</th><th scope="col">Criterio de la matriz aplicado</th><th scope="col" class="col-num">Consecuencia</th><th scope="col">Zona</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="col-num"><span class="ram__num">1</span></td><th scope="row">Las otras unidades cubren el caudal y no se cierran pozos</th><td>Restricciones a la actividad sin afectación grave de la producción</td><td class="col-num">D</td><td><span class="ram__zona" data-zona="m">D4 · Moderado</span></td></tr>
+                <tr><td class="col-num"><span class="ram__num">2</span></td><th scope="row">No hay respaldo y se cierran pozos durante algunos días</th><td>Indisponibilidad de la operación de 3 a 5 días</td><td class="col-num">C</td><td><span class="ram__zona" data-zona="a">C4 · Alto</span></td></tr>
+                <tr><td class="col-num"><span class="ram__num">3</span></td><th scope="row">No hay respaldo y la salida dura semanas, como la falla de 72 días</th><td>Cierre temporal o restricciones que implican una afectación grave de la producción</td><td class="col-num">B</td><td><span class="ram__zona" data-zona="ma">B4 · Muy alto</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fuente">Matriz, escalas y criterios: matriz RAM corporativa, nivel de macroproceso (<i>Matriz de valoración de riesgos corporativa</i>, 2024) <span class="etiqueta etiqueta--doc">Documentado</span>. Asignación de los escenarios: <span class="etiqueta etiqueta--inf">Inferencia</span>. Ningún escenario llega a la consecuencia A: esa categoría exige una parada general del campo de más de cinco días o una indisponibilidad de la operación de más de dos semanas, y una sola unidad aporta el 16,7&nbsp;% de la capacidad, así que su salida reduce la operación pero no la detiene por completo. La dimensión económica no se valora, porque no se conoce la producción diferida atribuible a la unidad.</p>
+
+          <div class="aviso">
+            <span class="aviso__titulo">Lo que exige la matriz y cómo lo atiende el plan</span>
+            <p>Para los riesgos de macroproceso en zona alta o muy alta, la matriz pide el seguimiento del Responsable de la gestión del riesgo y considerar un plan de tratamiento; en zona muy alta, además, monitorear el riesgo al menos una vez al año y prever que pueda requerir la atención del comité ejecutivo. El Plan Predictivo cumple la función de plan de tratamiento: reduce la probabilidad al detectar la degradación antes de la falla y acorta la recuperación al planificar la intervención. Su seguimiento mensual de indicadores y las revisiones de los meses 6 y 12 superan el monitoreo mínimo que exige la matriz. La medida que más baja la consecuencia es demostrar el respaldo (recomendación 9), porque llevaría la unidad del escenario 3 al 1.</p>
           </div>
 
           <h4>Análisis de riesgos de proceso (HAZOP) del sistema</h4>
+          <p>El sistema de inyección cuenta con un estudio HAZOP documentado, realizado antes del arranque de la unidad. El estudio valoró las desviaciones del proceso y el riesgo residual de cada escenario, considerando las salvaguardas de diseño.</p>
           <div class="hazop" role="list" aria-label="Resultado residual de los escenarios HAZOP">
             <div role="listitem"><strong>50</strong><span>escenarios con riesgo residual bajo o muy bajo</span></div>
             <div role="listitem"><strong>19</strong><span>escenarios con riesgo medio aceptado</span></div>
             <div role="listitem"><strong>0</strong><span>escenarios con riesgo alto o muy alto</span></div>
           </div>
+          <p class="fuente">Fuente: estudio HAZOP del sistema, previo al arranque, citado en el análisis de criticidad (<i>Análisis de criticidad</i>, 2026) <span class="etiqueta etiqueta--doc">Documentado</span>.</p>
           <div class="aviso">
             <span class="aviso__titulo">Lectura</span>
-            <p>El riesgo residual aceptable del HAZOP supone que las salvaguardas funcionan. No reemplaza la criticidad de mantenimiento, que además considera la producción, la disponibilidad, la confiabilidad, la mantenibilidad y la redundancia.</p>
+            <p>El riesgo residual aceptable del HAZOP supone que las salvaguardas funcionan, y se valoró antes de que la unidad acumulara historial de fallas. No reemplaza la criticidad de Mantenimiento, que además considera la producción, la disponibilidad, la confiabilidad, la mantenibilidad y la redundancia.</p>
           </div>
         </div>
 
@@ -369,7 +446,7 @@
             </p>
             <p>
               Se calculan dos NPR. El <strong>actual</strong> usa la detección con las prácticas existentes; el <strong>esperado</strong> usa la detección
-              que tendría la unidad con la técnica predictiva propuesta en operación estable. Como solo cambia D, la diferencia entre ambos mide
+              que tendría la unidad con la técnica Predictiva propuesta en operación estable. Como solo cambia D, la diferencia entre ambos mide
               el aporte del Mantenimiento Predictivo.
             </p>
             <p>
@@ -378,7 +455,7 @@
             </p>
             <p>
               <strong>Función principal:</strong> impulsar agua tratada desde la succión hasta el cabezal de inyección con el caudal y la presión
-              requeridos, dentro de los límites de protección del equipo.
+              requeridos, de forma continua las 24 horas del día y los 7 días de la semana (24/7), dentro de los límites de protección del equipo.
             </p>
           </div>
 
@@ -390,7 +467,7 @@
             </div>
             <div class="aviso">
               <span class="aviso__titulo">Propuesta del autor</span>
-              <p>Las escalas y las calificaciones son una propuesta de ingeniería. Deben validarse en un taller con operación, mantenimiento y el fabricante, previsto en el cronograma de implementación.</p>
+              <p>Las escalas y las calificaciones son una propuesta de ingeniería. Deben validarse en un taller con operación, Mantenimiento y el fabricante, previsto en el cronograma de implementación.</p>
             </div>
             <p class="fuente">Calificaciones: <span class="etiqueta etiqueta--pro">Propuesta</span> · Eventos que las sustentan: <span class="etiqueta etiqueta--doc">Documentado</span> · NPR esperado: <span class="etiqueta etiqueta--esp">Esperado</span></p>
           </aside>
@@ -594,7 +671,7 @@
                 </tr>
                 <tr id="modo-m11">
                   <th scope="row">M11</th>
-                  <td><strong>Falla de la válvula de retención (flujo inverso)</strong><small>Causa: desgaste o atascamiento del obturador.</small></td>
+                  <td><strong>Falla de la válvula de retención (cheque)</strong><small>Efecto: flujo inverso. Causa: desgaste o atascamiento del obturador.</small></td>
                   <td>Flujo inverso y giro inverso en la parada.</td>
                   <td>Escenario del análisis de riesgos de proceso; sin evento registrado <span class="etiqueta etiqueta--inf">Inferencia</span></td>
                   <td class="col-num">8</td><td class="col-num">3</td><td class="col-num">9</td>
@@ -609,7 +686,7 @@
                 <tr class="fmea__grupo"><th scope="colgroup" colspan="11"><span class="fmea__grupo-texto">Monitoreo <span>Pérdida de protección o disparos espurios</span></span></th></tr>
                 <tr id="modo-m10">
                   <th scope="row">M10</th>
-                  <td><strong>Deriva o falla de instrumentación</strong><small>Causa: deriva de transmisores, conexiones o configuración de temporizaciones.</small></td>
+                  <td><strong>Desviación o falla de instrumentación</strong><small>Causa: desviación de transmisores, conexiones o configuración de temporizaciones.</small></td>
                   <td>Disparo espurio o protección no disponible.</td>
                   <td>Oct. 2024: disparos por baja succión; may. 2025: error de temperatura; 2026: canales sin señal y valores fuera de rango en el historiador</td>
                   <td class="col-num">6</td><td class="col-num">7</td><td class="col-num">8</td>
@@ -629,7 +706,7 @@
                   <td>May. 2025 y ago. 2026; ≈ 12 días fuera de servicio en 2026 (historiador)</td>
                   <td class="col-num">8</td><td class="col-num">8</td><td class="col-num">9</td>
                   <td class="npr" data-banda="4"><span class="npr__valor">576</span><span class="npr__barra" style="--npr: 576"></span></td>
-                  <td><em>Fuera del predictivo:</em> gestión de obsolescencia y repuestos</td>
+                  <td><em>Fuera del Predictivo:</em> gestión de obsolescencia y repuestos</td>
                   <td class="col-num">9</td>
                   <td class="npr" data-banda="4"><span class="npr__valor">576</span><span class="npr__barra" style="--npr: 576"></span></td>
                 </tr>
@@ -642,7 +719,7 @@
         <!-- NPR actual vs esperado -->
         <div class="subseccion revelar">
           <h3>Reducción esperada del riesgo</h3>
-          <p>El gráfico ordena los modos por su NPR actual y muestra hasta dónde lo reduciría la estrategia predictiva. La longitud de cada tramo es el aporte esperado de la detección temprana.</p>
+          <p>El gráfico ordena los modos por su NPR actual y muestra hasta dónde lo reduciría la estrategia Predictiva. La longitud de cada tramo es el aporte esperado de la detección temprana.</p>
           <ul class="leyenda-grafico" aria-hidden="true">
             <li><span class="leyenda-grafico__marca leyenda-grafico__marca--actual"></span>NPR actual</li>
             <li><span class="leyenda-grafico__marca leyenda-grafico__marca--esperado"></span>NPR esperado con la estrategia propuesta <span class="etiqueta etiqueta--esp">Esperado</span></li>
@@ -650,7 +727,7 @@
           <div class="grafico-envoltura" tabindex="0" role="region" aria-label="Gráfico de NPR actual y esperado; se desplaza horizontalmente en pantallas pequeñas">
             <svg class="mancuerna" viewBox="0 0 1000 500" role="img" aria-labelledby="mancuerna-titulo mancuerna-desc">
               <title id="mancuerna-titulo">NPR actual y esperado por modo de falla</title>
-              <desc id="mancuerna-desc">Doce modos ordenados por NPR actual. M09 comunicaciones, 576 sin reducción porque se gestiona fuera del predictivo. M06 daño interno, de 480 a 240. M08 variador, de 441 a 252. M10 instrumentación, de 336 a 210. M02 cojinetes de la cámara, de 256 a 128. M03 lubricante, de 252 a 168. M11 válvula de retención, de 216 a 144. M04 sellos del motor, de 210 a 175. M07 térmica del motor, de 180 a 90. M12 calidad de energía, de 175 a 125. M01 desalineación, de 168 a 84. M05 cavitación, de 168 a 84. Los valores completos están en la matriz FMEA.</desc>
+              <desc id="mancuerna-desc">Doce modos ordenados por NPR actual. M09 comunicaciones, 576 sin reducción porque se gestiona fuera del Predictivo. M06 daño interno, de 480 a 240. M08 variador, de 441 a 252. M10 instrumentación, de 336 a 210. M02 cojinetes de la cámara, de 256 a 128. M03 lubricante, de 252 a 168. M11 válvula de retención, de 216 a 144. M04 sellos del motor, de 210 a 175. M07 térmica del motor, de 180 a 90. M12 calidad de energía, de 175 a 125. M01 desalineación, de 168 a 84. M05 cavitación, de 168 a 84. Los valores completos están en la matriz FMEA.</desc>
 
               <g class="mancuerna__eje" aria-hidden="true">
                 <line x1="340" y1="50" x2="340" y2="460"/><text x="340" y="38">0</text>
@@ -664,7 +741,7 @@
               <text class="mancuerna__titulo-eje" x="610" y="490" aria-hidden="true">NPR = S × O × D (escala mostrada de 0 a 600; máximo teórico 1.000)</text>
 
               <g class="mancuerna__fila" aria-hidden="true">
-                <title>M09 · NPR actual 576 · sin reducción: se gestiona fuera del predictivo</title>
+                <title>M09 · NPR actual 576 · sin reducción: se gestiona fuera del Predictivo</title>
                 <rect class="mancuerna__zona" x="0" y="53" width="1000" height="34"/>
                 <text class="mancuerna__etiqueta" x="20" y="74"><tspan class="mancuerna__id">M09</tspan> Comunicaciones variador–PLC</text>
                 <circle class="mancuerna__actual" cx="858.4" cy="70" r="7"/>
@@ -693,7 +770,7 @@
               <g class="mancuerna__fila" aria-hidden="true">
                 <title>M10 · NPR actual 336 → esperado 210 (−38 %)</title>
                 <rect class="mancuerna__zona" x="0" y="155" width="1000" height="34"/>
-                <text class="mancuerna__etiqueta" x="20" y="176"><tspan class="mancuerna__id">M10</tspan> Deriva de instrumentación</text>
+                <text class="mancuerna__etiqueta" x="20" y="176"><tspan class="mancuerna__id">M10</tspan> Desviación de instrumentación</text>
                 <line class="mancuerna__tramo" x1="529" y1="172" x2="642.4" y2="172"/>
                 <circle class="mancuerna__esperado" cx="529" cy="172" r="6"/>
                 <circle class="mancuerna__actual" cx="642.4" cy="172" r="7"/>
@@ -723,7 +800,7 @@
               <g class="mancuerna__fila" aria-hidden="true">
                 <title>M11 · NPR actual 216 → esperado 144 (−33 %)</title>
                 <rect class="mancuerna__zona" x="0" y="257" width="1000" height="34"/>
-                <text class="mancuerna__etiqueta" x="20" y="278"><tspan class="mancuerna__id">M11</tspan> Válvula de retención</text>
+                <text class="mancuerna__etiqueta" x="20" y="278"><tspan class="mancuerna__id">M11</tspan> Válvula de retención (cheque)</text>
                 <line class="mancuerna__tramo" x1="469.6" y1="274" x2="534.4" y2="274"/>
                 <circle class="mancuerna__esperado" cx="469.6" cy="274" r="6"/>
                 <circle class="mancuerna__actual" cx="534.4" cy="274" r="7"/>
@@ -782,14 +859,14 @@
               </g>
             </svg>
           </div>
-          <p class="fuente">Resultado esperado, no obtenido: supone la estrategia en operación estable y solo modifica la detección. La reducción de la severidad o de la ocurrencia dependerá de las acciones correctivas que se deriven de las alertas.</p>
+          <p class="fuente">Resultado esperado, no obtenido: supone la estrategia en operación estable y solo modifica la detección. La reducción de la severidad o de la ocurrencia dependerá de las acciones Correctivas que se deriven de las alertas.</p>
         </div>
 
         <!-- Lectura -->
         <div class="subseccion revelar">
           <h3>Lectura de la matriz</h3>
           <ul class="mensajes" aria-label="Lectura de la matriz FMEA">
-            <li><strong>El riesgo más alto no se resuelve con predictivo.</strong> M09 (NPR 576) depende de la obsolescencia de las comunicaciones y de la disponibilidad de repuestos. Presentarlo así evita sobrevender la estrategia.</li>
+            <li><strong>El riesgo más alto no se resuelve con Predictivo.</strong> M09 (NPR 576) depende de la obsolescencia de las comunicaciones y de la disponibilidad de repuestos. Por eso es necesaria una actualización del sistema, que actualmente se está concretando con el proveedor.</li>
             <li><strong>Las mayores reducciones están donde la consecuencia es mayor.</strong> M06 y M08, con la indisponibilidad más larga y la mayor vulnerabilidad de repuestos, bajan su NPR en 240 y 189 puntos.</li>
             <li><strong>La detección es la brecha común.</strong> Las variables ya existen en el PLC, pero sin análisis de tendencia; la mayoría de los modos se detecta hoy por alarma o por síntomas tardíos.</li>
             <li><strong>El bloque de conversión concentra modos.</strong> Cinco de los doce modos están en el motor, el acople y la cámara de empuje, con la vibración y la lubricación como síntomas recurrentes.</li>
@@ -802,14 +879,14 @@
           <p>No todos los modos se gestionan mejor con Mantenimiento Predictivo. Cuando la falla no da señales previas medibles, o cuando la causa está en la gestión del activo, corresponde otra estrategia.</p>
           <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-estrategias">
             <table class="tabla">
-              <caption id="cap-estrategias">Modos con estrategia principal distinta del predictivo.</caption>
+              <caption id="cap-estrategias">Modos con estrategia principal distinta del Predictivo.</caption>
               <thead>
-                <tr><th scope="col">Modo</th><th scope="col">Por qué el predictivo no basta</th><th scope="col">Estrategia que corresponde</th></tr>
+                <tr><th scope="col">Modo</th><th scope="col">Por qué el Predictivo no basta</th><th scope="col">Estrategia que corresponde</th></tr>
               </thead>
               <tbody>
                 <tr><th scope="row">M09 · Comunicaciones</th><td>La falla no presenta degradación medible antes de ocurrir.</td><td>Gestión de obsolescencia: plan de migración, repuestos críticos en sitio y soporte del fabricante.</td></tr>
-                <tr><th scope="row">M10 · Instrumentación</th><td>La deriva de un sensor altera la medición en la que se apoya el propio predictivo.</td><td>Validación de instrumentación: calibración periódica, comparación cruzada de señales y control de cambios en temporizaciones.</td></tr>
-                <tr><th scope="row">M11 · Válvula de retención</th><td>Es una falla oculta: solo se manifiesta cuando la unidad se detiene.</td><td>Prueba funcional periódica (búsqueda de fallas) aprovechando las paradas.</td></tr>
+                <tr><th scope="row">M10 · Instrumentación</th><td>La desviación de un sensor altera la medición en la que se apoya el propio Predictivo.</td><td>Validación de instrumentación: calibración periódica, comparación cruzada de señales y control de cambios en temporizaciones.</td></tr>
+                <tr><th scope="row">M11 · Válvula de retención (cheque)</th><td>Es una falla oculta: solo se manifiesta cuando la unidad se detiene.</td><td>Prueba funcional periódica (búsqueda de fallas) aprovechando las paradas.</td></tr>
                 <tr><th scope="row">M04 · Sellos del motor</th><td>La fuga se observa a simple vista; el análisis de aceite solo la complementa.</td><td>Inspección sistemática en ruta y corrección planificada.</td></tr>
                 <tr><th scope="row">M12 · Calidad de energía</th><td>La causa suele estar fuera de la unidad, en la generación o en la red.</td><td>Análisis de eventos eléctricos coordinado con el área de generación.</td></tr>
               </tbody>
@@ -826,7 +903,7 @@
     <section class="seccion" id="predictivo" aria-labelledby="titulo-predictivo">
       <div class="contenedor">
         <header class="seccion__cabecera">
-          <span class="seccion__numero">04 · Estrategia predictiva</span>
+          <span class="seccion__numero">04 · Estrategia Predictiva</span>
           <h2 class="seccion__titulo" id="titulo-predictivo">¿Cómo detectar cada falla antes de que ocurra?</h2>
           <p class="entradilla">Cinco técnicas cubren los modos de falla que dan señales previas medibles. La mayoría de las variables ya llega al PLC; la brecha está en analizarlas como tendencia y convertirlas en decisiones.</p>
         </header>
@@ -844,7 +921,7 @@
             </li>
             <li class="nivel">
               <span class="nivel__pregunta">¿Debo intervenir?</span>
-              <h4>Mantenimiento basado en condición</h4>
+              <h4>Mantenimiento Basado en Condición</h4>
               <p>Decide la intervención según el estado evaluado, en lugar de hacerlo por calendario o después de la falla.</p>
               <p class="nivel__aqui"><strong>En P-077J:</strong> cada alerta validada genera un aviso en SAP&nbsp;PM con la acción que corresponde al modo de falla.</p>
             </li>
@@ -903,7 +980,7 @@
                 <div><dt>Variables</dt><dd>Temperatura superficial del motor y del acople, de las conexiones de la celda y del variador, y de su ventilación.</dd></div>
                 <div><dt>Modalidad</dt><dd>Ruta trimestral con la unidad en carga.</dd></div>
               </dl>
-              <p class="tecnica__porque"><strong>Justificación:</strong> tras la vibración de noviembre de 2024 se recomendó mantener la termografía. Es la técnica más directa para la ventilación y las conexiones del variador, cuyos eventos retiraron la función completa. Rinde más como parte de un programa predictivo, con rutas periódicas, carga estable e imágenes de referencia para comparar (Fluke Corporation, 2005).</p>
+              <p class="tecnica__porque"><strong>Justificación:</strong> tras la vibración de noviembre de 2024 se recomendó mantener la termografía. Es la técnica más directa para la ventilación y las conexiones del variador, cuyos eventos retiraron la función completa. Rinde más como parte de un programa Predictivo, con rutas periódicas, carga estable e imágenes de referencia para comparar (Fluke Corporation, 2005).</p>
             </article>
 
             <article class="tecnica" id="tecnica-t4" aria-labelledby="tecnica-t4-titulo">
@@ -944,7 +1021,7 @@
               <li><strong>Cobertura.</strong> Los defectos de cojinetes y la cavitación ya tienen detección con el espectro de vibración (<a href="#tecnica-t1">T1</a>) y con la presión de succión y el diferencial del filtro (<a href="#tecnica-t4">T4</a>).</li>
               <li><strong>Foco del piloto.</strong> Una ruta adicional antes de estabilizar las cinco técnicas reparte el esfuerzo del primer año.</li>
             </ul>
-            <p>Se propone evaluarlo en la etapa de mejora para dos usos que las demás técnicas no cubren bien: comprobar el paso de la válvula de retención (<a class="chip" href="#modo-m11">M11</a>), que tiene una de las detecciones más débiles del FMEA (D&nbsp;=&nbsp;9), y complementar la termografía en la inspección de la celda de 4,16&nbsp;kV. <span class="etiqueta etiqueta--pro">Propuesta</span></p>
+            <p>Se propone evaluarlo en la etapa de mejora para dos usos que las demás técnicas no cubren bien: comprobar el paso de la válvula de retención o cheque (<a class="chip" href="#modo-m11">M11</a>), que tiene una de las detecciones más débiles del FMEA (D&nbsp;=&nbsp;9), y complementar la termografía en la inspección de la celda de 4,16&nbsp;kV. <span class="etiqueta etiqueta--pro">Propuesta</span></p>
           </div>
 
           <div class="fotos fotos--2">
@@ -990,8 +1067,8 @@
                 <tr><th scope="row"><span class="num">M07</span> Degradación térmica del motor</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"><span class="punto" aria-hidden="true"></span><span class="sr-only">complementaria</span></td><td class="col-num"></td><td class="col-num"><span class="punto punto--principal" aria-hidden="true"></span><span class="sr-only">principal</span></td><td></td></tr>
                 <tr><th scope="row"><span class="num">M08</span> Potencia o ventilación del variador</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"><span class="punto punto--principal" aria-hidden="true"></span><span class="sr-only">principal</span></td><td class="col-num"></td><td class="col-num"><span class="punto punto--principal" aria-hidden="true"></span><span class="sr-only">principal</span></td><td></td></tr>
                 <tr><th scope="row"><span class="num">M09</span> Comunicaciones variador–PLC</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td>Gestión de obsolescencia y repuestos</td></tr>
-                <tr><th scope="row"><span class="num">M10</span> Deriva de instrumentación</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td>Validación cruzada y calibración</td></tr>
-                <tr><th scope="row"><span class="num">M11</span> Válvula de retención</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"><span class="punto" aria-hidden="true"></span><span class="sr-only">complementaria</span></td><td class="col-num"></td><td>Prueba funcional en paradas</td></tr>
+                <tr><th scope="row"><span class="num">M10</span> Desviación de instrumentación</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td>Validación cruzada y calibración</td></tr>
+                <tr><th scope="row"><span class="num">M11</span> Válvula de retención (cheque)</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"><span class="punto" aria-hidden="true"></span><span class="sr-only">complementaria</span></td><td class="col-num"></td><td>Prueba funcional en paradas</td></tr>
                 <tr><th scope="row"><span class="num">M12</span> Calidad de energía</th><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"></td><td class="col-num"><span class="punto punto--principal" aria-hidden="true"></span><span class="sr-only">principal</span></td><td>Coordinación con generación</td></tr>
               </tbody>
             </table>
@@ -1000,24 +1077,24 @@
           <h4>Puntos de medición</h4>
           <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-puntos">
             <table class="tabla tabla--puntos">
-              <caption id="cap-puntos">Plan de medición propuesto. Los valores numéricos de alerta se definirán con el fabricante durante el piloto.</caption>
+              <caption id="cap-puntos">Plan de medición propuesto. Los valores numéricos de alerta se definirán en A05, con el fabricante y las zonas de severidad de la norma, y se ajustarán en el piloto (A10).</caption>
               <thead>
                 <tr><th scope="col">Punto</th><th scope="col">Variable</th><th scope="col">Técnica</th><th scope="col">Modalidad</th><th scope="col">Frecuencia</th><th scope="col">Responsable</th><th scope="col">Criterio de alerta</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Cámara de empuje</th><td>Vibración global horizontal, RMS</td><td class="col-tec">T1</td><td>En línea, existente</td><td>Continua</td><td>Operación y analista de condición</td><td>Cambio sostenido respecto de la línea base</td></tr>
-                <tr><th scope="row">Inicio de cada cuerpo de bomba</th><td>Vibración global horizontal, RMS</td><td class="col-tec">T1</td><td>En línea, existente</td><td>Continua</td><td>Operación y analista de condición</td><td>Cambio sostenido respecto de la línea base</td></tr>
-                <tr><th scope="row">Motor, acople y cámara</th><td>Espectro y forma de onda</td><td class="col-tec">T1</td><td>Ruta</td><td>Mensual</td><td>Analista de condición</td><td>Aparición o crecimiento de componentes asociados a un modo de falla</td></tr>
+                <tr><th scope="row">Cámara de empuje</th><td>Vibración global horizontal, RMS</td><td class="col-tec">T1</td><td>En línea, existente</td><td>Continua</td><td>Operación y Agente de IA; valida el Supervisor de Mantenimiento</td><td>Cambio sostenido respecto de la línea base</td></tr>
+                <tr><th scope="row">Inicio de cada cuerpo de bomba</th><td>Vibración global horizontal, RMS</td><td class="col-tec">T1</td><td>En línea, existente</td><td>Continua</td><td>Operación y Agente de IA; valida el Supervisor de Mantenimiento</td><td>Cambio sostenido respecto de la línea base</td></tr>
+                <tr><th scope="row">Motor, acople y cámara</th><td>Espectro y forma de onda</td><td class="col-tec">T1</td><td>Ruta</td><td>Mensual</td><td>Especialista en vibraciones; el Agente registra</td><td>Aparición o crecimiento de componentes asociados a un modo de falla</td></tr>
                 <tr><th scope="row">Cámara de empuje</th><td>Temperatura de cojinetes</td><td class="col-tec">T1</td><td>En línea, existente</td><td>Continua</td><td>Operación</td><td>Tendencia creciente con carga y ambiente comparables</td></tr>
-                <tr><th scope="row">Cámara de empuje y motor</th><td>Aceite: viscosidad, agua, partículas y metales</td><td class="col-tec">T2</td><td>Muestra a laboratorio</td><td>Trimestral; mensual en la línea base</td><td>Analista de condición</td><td>Límites del laboratorio y del fabricante: ISO VG 22 en el motor (placa); grado de la cámara por confirmar</td></tr>
+                <tr><th scope="row">Cámara de empuje y motor</th><td>Aceite: viscosidad, agua, partículas y metales</td><td class="col-tec">T2</td><td>Muestra a laboratorio</td><td>Trimestral; mensual en la línea base</td><td>Laboratorio; el Agente registra y compara con los límites</td><td>Límites del laboratorio y del fabricante: ISO VG 22 en el motor (placa); grado de la cámara por confirmar</td></tr>
                 <tr><th scope="row">Sistema de lubricación</th><td>Presión y nivel</td><td class="col-tec">T2</td><td>En línea, existente</td><td>Continua</td><td>Operación</td><td>Caída sostenida respecto de la línea base</td></tr>
                 <tr><th scope="row">Motor, acople, celda y variador</th><td>Temperatura superficial</td><td class="col-tec">T3</td><td>Ruta con carga</td><td>Trimestral</td><td>Termógrafo calificado</td><td>Diferencia respecto de componentes similares en igual condición</td></tr>
-                <tr><th scope="row">Succión, descarga y filtro</th><td>Presiones, caudal y presión diferencial</td><td class="col-tec">T4</td><td>En línea, existente</td><td>Continua</td><td>Analista de condición</td><td>Desviación de la relación presión–caudal de referencia</td></tr>
-                <tr><th scope="row">Motor y variador</th><td>Corriente, torque y potencia</td><td class="col-tec">T5</td><td>En línea, existente; corriente sin historizar</td><td>Continua</td><td>Analista de condición</td><td>Relación potencia–caudal fuera de la línea base; caída de torque con la unidad en marcha</td></tr>
+                <tr><th scope="row">Succión, descarga y filtro</th><td>Presiones, caudal y presión diferencial</td><td class="col-tec">T4</td><td>En línea, existente</td><td>Continua</td><td>Agente de IA; valida el Supervisor de Mantenimiento</td><td>Desviación de la relación presión–caudal de referencia</td></tr>
+                <tr><th scope="row">Motor y variador</th><td>Corriente, torque y potencia</td><td class="col-tec">T5</td><td>En línea, existente; corriente sin historizar</td><td>Continua</td><td>Agente de IA; valida el Supervisor de Mantenimiento</td><td>Relación potencia–caudal fuera de la línea base; caída de torque con la unidad en marcha</td></tr>
                 <tr><th scope="row">Motor</th><td>Temperatura de cojinetes, lado acople y lado opuesto</td><td class="col-tec">T1</td><td>En línea, existente</td><td>Continua</td><td>Operación</td><td>Tendencia creciente a carga comparable</td></tr>
                 <tr><th scope="row">Motor</th><td>Temperatura de devanados</td><td class="col-tec">T5</td><td>En línea, existente</td><td>Continua</td><td>Operación</td><td>Tendencia creciente a carga comparable</td></tr>
-                <tr><th scope="row">Variador</th><td>Registro de eventos y alarmas</td><td class="col-tec">T5</td><td>Descarga de registros</td><td>Mensual</td><td>Analista eléctrico</td><td>Repetición de un mismo código de alarma</td></tr>
-                <tr><th scope="row">Válvula de retención</th><td>Caída de presión y giro inverso en la parada</td><td class="col-tec">Prueba</td><td>Prueba funcional</td><td>Cada parada programada</td><td>Operación</td><td>Flujo inverso o giro inverso detectado</td></tr>
+                <tr><th scope="row">Variador</th><td>Registro de eventos y alarmas</td><td class="col-tec">T5</td><td>Descarga de registros</td><td>Mensual</td><td>Técnico eléctrico descarga; el Agente analiza</td><td>Repetición de un mismo código de alarma</td></tr>
+                <tr><th scope="row">Válvula de retención (cheque)</th><td>Caída de presión y giro inverso en la parada</td><td class="col-tec">Prueba</td><td>Prueba funcional</td><td>Cada parada programada</td><td>Operación</td><td>Flujo inverso o giro inverso detectado</td></tr>
               </tbody>
             </table>
           </div>
@@ -1025,13 +1102,128 @@
 
           <div class="aviso">
             <span class="aviso__titulo">Lo que ya registra el historiador</span>
-            <p>Entre julio y diciembre de 2026 se registraron el caudal; las presiones de succión, descarga y lubricación; la presión diferencial del filtro; las temperaturas de la cámara de empuje, de los cojinetes y de los seis devanados del motor; la vibración en tres puntos (cámara de empuje e inicio de cada cuerpo de bomba), y la tensión y la temperatura del variador. La corriente y el bus DC del variador aparecen en el HMI, pero no se historizan: deben habilitarse antes del piloto, porque sin la corriente T5 pierde su variable principal. El motor no tiene vibración en línea; sus cojinetes se vigilan por temperatura y con la ruta de T1.</p>
+            <p>Entre julio y diciembre de 2026 se registraron el caudal; las presiones de succión, descarga y lubricación; la presión diferencial del filtro; las temperaturas de la cámara de empuje, de los cojinetes y de los seis devanados del motor; la vibración en tres puntos (cámara de empuje e inicio de cada cuerpo de bomba), y la tensión y la temperatura del variador. La corriente y el bus DC del variador aparecen en el HMI, pero no se historizan: deben habilitarse antes del piloto, porque sin la corriente T5 pierde su variable principal. El PLC tiene configurados dos canales de vibración para los cojinetes del motor, pero no reciben una señal válida. Mientras se recuperan, esos cojinetes se vigilan por temperatura y con la ruta de T1.</p>
           </div>
 
           <div class="aviso aviso--atencion">
             <span class="aviso__titulo">Límites de alarma</span>
-            <p>No se publican valores de ajuste operativos. El valor de 0,36&nbsp;in/s de 2024 es RMS, pero aún no se asignan zonas de severidad: corresponden a la parte aplicable de las normas de vibración, previsiblemente ISO 10816-7 para la bomba e ISO 20816-3 para el motor (ISO, 2009, 2026b), y falta confirmar la clase y el soporte de la máquina. Por eso los criterios iniciales se basan en el cambio respecto de una línea base propia, comparando con lecturas anteriores en condiciones similares (Mais, 2002).</p>
+            <p>Los límites de alarma del PLC se consultaron para este análisis, pero no se publican, como ningún otro valor de ajuste operativo. El valor de 0,36&nbsp;in/s de 2024 es RMS, pero aún no se asignan zonas de severidad: corresponden a la parte aplicable de las normas de vibración, previsiblemente ISO 10816-7 para la bomba e ISO 20816-3 para el motor (ISO, 2009, 2026b). Estos pendientes se cierran en la actividad A05 del cronograma: el equipo define la categoría de la bomba con base en su criticidad, el fabricante confirma el tipo de soporte de la bomba y del motor (o se mide en la parada de la semana 13) y, con esos datos, se asignan las zonas y se comparan con los límites de vibración del PLC. Mientras tanto, los criterios iniciales se basan en el cambio respecto de una línea base propia, comparando con lecturas anteriores en condiciones similares (Mais, 2002).</p>
           </div>
+
+          <h4>De la alarma del PLC a la alerta Predictiva</h4>
+          <p>El PLC ya tiene alarmas configuradas para las variables de la unidad, y hoy ninguna variable con su límite bien configurado está en alarma <span class="etiqueta etiqueta--doc">Documentado</span>. Esas alarmas protegen al equipo, pero avisan tarde: actúan cuando la falla ya está en curso. El Predictivo trabaja antes, en la franja entre la línea base y la alarma. La vibración del primer cuerpo lo muestra: subió 70&nbsp;% entre julio y diciembre de 2026 y, para el PLC, sigue en condición normal. Si siguiera subiendo al mismo ritmo, la alarma tardaría más de un año en activarse; el criterio Predictivo la marca desde los primeros meses <span class="etiqueta etiqueta--inf">Inferencia</span>.</p>
+          <figure class="umbrales">
+            <div class="umbrales__escala" aria-hidden="true">
+              <span></span>
+              <span class="umbrales__zonas"><span>Línea base</span><span>Alerta Predictiva</span><span>Alarma del PLC</span><span>Muy alta</span></span>
+            </div>
+            <ul class="umbrales__lista">
+              <li class="umbral">
+                <span class="umbral__variable">Vibración del primer cuerpo<small><span class="col-tec">T1</span> M06</small></span>
+                <span class="umbral__barra" role="img" aria-label="Pasó de la línea base a la franja de alerta Predictiva; lejos de la alarma del PLC.">
+                  <span class="umbral__tendencia" style="--desde: 14; --hasta: 44"></span>
+                  <span class="umbral__marca" style="--pos: 44"><span>dic. 2026</span></span>
+                </span>
+                <span class="umbral__nota">70&nbsp;% por encima de la línea base de julio; para el PLC sigue en condición normal.</span>
+              </li>
+              <li class="umbral">
+                <span class="umbral__variable">Cojinete del motor, lado acople<small><span class="col-tec">T1</span> M04</small></span>
+                <span class="umbral__barra" role="img" aria-label="Estable en la línea base; es la temperatura más cercana a su alarma.">
+                  <span class="umbral__marca" style="--pos: 30"><span>dic. 2026</span></span>
+                </span>
+                <span class="umbral__nota">Estable. Es la temperatura más cercana a su alarma, y entre la alarma y la muy alta hay poco recorrido.</span>
+              </li>
+              <li class="umbral">
+                <span class="umbral__variable">Diferencial del filtro de succión<small><span class="col-tec">T4</span> M05</small></span>
+                <span class="umbral__barra" role="img" aria-label="Sube después de cada limpieza; las limpiezas se hicieron antes de la alarma.">
+                  <span class="umbral__tendencia umbral__tendencia--ciclo" style="--desde: 6; --hasta: 50"></span>
+                  <span class="umbral__marca" style="--pos: 6"><span>tras limpiar</span></span>
+                </span>
+                <span class="umbral__nota">Las tres limpiezas de 2026 se hicieron antes de la alarma: el criterio real de limpieza no está escrito.</span>
+              </li>
+            </ul>
+            <figcaption>Esquema sin escala: las franjas muestran el orden de los criterios, no sus valores.</figcaption>
+          </figure>
+          <p class="fuente">Alarmas: configuración del PLC de la unidad, consultada en diciembre de 2026 (<i>Configuración de alarmas del PLC de la unidad P-077J</i>, 2026) <span class="etiqueta etiqueta--doc">Documentado</span>. Tendencias: historiador (<i>Registro histórico de variables operacionales</i>, 2026). Posición en las franjas y plazo hasta la alarma: <span class="etiqueta etiqueta--inf">Inferencia</span>, con extrapolación lineal ilustrativa.</p>
+        </div>
+
+        <!-- Plan preventivo actual frente al predictivo -->
+        <div class="subseccion revelar">
+          <h3>Del Plan Preventivo actual al Predictivo</h3>
+          <p>La unidad ya tiene un Plan de Mantenimiento Preventivo en SAP&nbsp;PM. Cubre ocho equipos (la bomba, la bomba de recirculación de aceite, el motor principal, el motor de la bomba de lubricación, el variador, el transformador, la instrumentación y el PLC con su HMI) y lo ejecutan tres especialidades: mecánica, eléctrica e instrumentación. Su hoja de ruta tiene 163 operaciones. Muchas son de seguridad y logística (permiso de trabajo, bloqueo y etiquetado, desplazamiento y cierre de la orden), pero varias ya revisan la condición del equipo. El problema es que lo hacen con los sentidos o por calendario.</p>
+          <p>El Plan Predictivo no reemplaza ese plan, lo transforma. La tabla relaciona cada tarea técnica con los modos de falla y con la técnica que la convierte en una decisión basada en condición.</p>
+          <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-preventivo">
+            <table class="tabla tabla--preventivo">
+              <caption id="cap-preventivo">Tareas técnicas del Plan Preventivo actual y su transformación con el Plan Predictivo.</caption>
+              <thead>
+                <tr><th scope="col">Tarea actual de la hoja de ruta</th><th scope="col">Especialidad</th><th scope="col">Cómo se hace hoy</th><th scope="col">Modos</th><th scope="col">Qué cambia con el Predictivo</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Verificar ruidos y vibraciones</th><td>Mecánica</td><td>Inspección sensorial</td><td class="num">M01, M02, M06</td><td><span class="col-tec">T1</span> Tendencia continua de los tres puntos en línea y ruta mensual con espectro. La inspección sensorial se mantiene como complemento.</td></tr>
+                <tr><th scope="row">Medir los parámetros de funcionamiento y verificar la eficiencia de la bomba</th><td>Mecánica</td><td>Medición puntual en cada orden</td><td class="num">M05, M06</td><td><span class="col-tec">T4</span> Relación presión–caudal continua frente a la referencia tomada tras la reinstalación.</td></tr>
+                <tr><th scope="row">Verificar el nivel y cambiar el aceite y el filtro de la cámara de empuje</th><td>Mecánica</td><td>Cambio por calendario</td><td class="num">M02, M03</td><td><span class="col-tec">T2</span> El análisis de aceite decide cuándo cambiarlo. La verificación del nivel se mantiene en cada orden.</td></tr>
+                <tr><th scope="row">Inspeccionar el sistema y la unidad de lubricación</th><td>Mecánica</td><td>Inspección por calendario</td><td class="num">M03</td><td><span class="col-tec">T2</span> Presión y nivel de lubricación en línea con alerta por tendencia. La limpieza del radiador sigue siendo Preventiva.</td></tr>
+                <tr><th scope="row">Verificar la alineación del equipo</th><td>Mecánica</td><td>Verificación por calendario</td><td class="num">M01</td><td><span class="col-tec">T1</span> <span class="col-tec">T3</span> Componentes 1X y 2X del espectro y termografía del acople. La alineación se corrige cuando la condición lo indica.</td></tr>
+                <tr><th scope="row">Lubricar los rodamientos del motor</th><td>Mecánica</td><td>Tarea por calendario</td><td class="num">M04</td><td><span class="col-tec">T2</span> Análisis del aceite del motor y temperatura de los cojinetes en línea para confirmar la frecuencia.</td></tr>
+                <tr><th scope="row">Revisar los parámetros eléctricos y el estado térmico del motor</th><td>Eléctrica</td><td>Lectura puntual en cada orden</td><td class="num">M07</td><td><span class="col-tec">T5</span> <span class="col-tec">T3</span> Temperatura de los devanados en línea y termografía trimestral con carga.</td></tr>
+                <tr><th scope="row">Limpiar el gabinete y cambiar los filtros del variador</th><td>Eléctrica</td><td>Tarea por calendario, casi mensual</td><td class="num">M08</td><td><span class="col-tec">T3</span> <span class="col-tec">T5</span> La temperatura del variador, que ya se historiza, y la termografía permiten ajustar la frecuencia del cambio de filtros a la condición real.</td></tr>
+                <tr><th scope="row">Tomar los datos eléctricos del variador</th><td>Eléctrica</td><td>Registro manual en cada orden</td><td class="num">M08, M12</td><td><span class="col-tec">T5</span> Descarga mensual de eventos y tendencia de torque y potencia, registradas como documentos de medida en SAP&nbsp;PM.</td></tr>
+                <tr><th scope="row">Verificar los RTD, los transmisores y el sensor de vibraciones</th><td>Instrumentación</td><td>Verificación por calendario</td><td class="num">M10</td><td>Se mantiene: es la base de la validación de instrumentación. La validación cruzada de señales en el historiador indica cuándo adelantarla.</td></tr>
+                <tr><th scope="row">Respaldar y depurar los programas del PLC y del HMI</th><td>Instrumentación</td><td>Tarea por calendario</td><td class="num">M09</td><td>Se mantiene: el monitoreo no detecta este modo; se gestiona con la estrategia de obsolescencia.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fuente">Tareas y especialidades: hoja de ruta del Plan Preventivo de la unidad en SAP&nbsp;PM (<i>Registro de órdenes de mantenimiento preventivo</i>, 2026) <span class="etiqueta etiqueta--doc">Documentado</span>. Relación con los modos y cambios propuestos: <span class="etiqueta etiqueta--pro">Propuesta</span>.</p>
+        </div>
+
+        <!-- Respaldo para la implementación -->
+        <div class="subseccion revelar">
+          <p class="antetitulo">Respaldo para la implementación</p>
+          <h3>Qué se gana con el cambio</h3>
+          <p>Las tareas por calendario se ejecutan aunque el equipo esté bien y no detectan una degradación que avance entre dos órdenes. Con el Predictivo, las verificaciones sensoriales pasan a ser tendencias con un criterio de alerta, y los cambios de aceite y de filtros se hacen cuando la condición lo pide. El efecto se puede medir en horas, con las horas programadas del plan de P-077J en 2026: 719,4 Horas-Hombre en 32 órdenes.</p>
+
+          <div class="cifras cifras--beneficio">
+            <div class="cifra cifra--beneficio">
+              <svg class="cifra__icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+              <span class="cifra__valor">113 <span class="cifra__unidad">HH/año</span></span>
+              <span class="cifra__texto">Horas-Hombre programadas que dejan de ejecutarse.</span>
+              <span class="cifra__origen">7 órdenes del variador × 16,2 HH</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+            <div class="cifra cifra--beneficio">
+              <svg class="cifra__icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.8 14.4c2.3.2 4 1.8 4.6 4.6"/></svg>
+              <span class="cifra__valor">≈ 79 <span class="cifra__unidad">HH/año</span></span>
+              <span class="cifra__texto">Horas-Hombre netas para otras actividades, después de las tareas Predictivas.</span>
+              <span class="cifra__origen">113 − 34 HH de rutas y muestras</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+            <div class="cifra cifra--beneficio">
+              <svg class="cifra__icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15a7 7 0 1 1 14 0"/><path d="M12 15l3.5-4"/><path d="M4 19h16"/></svg>
+              <span class="cifra__valor">42 <span class="cifra__unidad">h/año</span></span>
+              <span class="cifra__texto">Más disponibilidad de la unidad, por las paradas que se evitan.</span>
+              <span class="cifra__origen">7 paradas del variador × 6 h</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+            <div class="cifra cifra--beneficio">
+              <svg class="cifra__icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 3.9 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.5-6.1 5.5-10z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg>
+              <span class="cifra__valor">105 mil <span class="cifra__unidad">bbl/año</span></span>
+              <span class="cifra__texto">Capacidad de inyección que se conserva en esas horas.</span>
+              <span class="cifra__origen">42 h × 60.000 BPD de diseño</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+          </div>
+
+          <h4>Lo que también respalda el cambio</h4>
+          <div class="factores">
+            <div class="factor"><span class="factor__valor">2 de 2</span><span class="factor__texto">órdenes Preventivas no ejecutadas en 2026 eran del variador: su frecuencia actual no se alcanza a cumplir.</span></div>
+            <div class="factor"><span class="factor__valor">7</span><span class="factor__texto">desenergizaciones y bloqueos menos al año sobre un equipo de media tensión.</span></div>
+            <div class="factor"><span class="factor__valor">7</span><span class="factor__texto">paradas y arranques menos al año del motor de 2.500&nbsp;HP.</span></div>
+            <div class="factor"><span class="factor__valor">289 de 353&nbsp;h</span><span class="factor__texto">de parada en los 167 días del historiador correspondieron a una sola falla.</span></div>
+          </div>
+
+          <p>El mayor cambio está en el variador. Hoy tiene órdenes casi mensuales y cada una exige desenergizarlo, lo que detiene la unidad. Con su temperatura, que ya se registra, la termografía y la descarga de eventos, el cambio de filtros y el ajuste de terminales pasan a depender de la condición, y su servicio se concentra en las tres ventanas trimestrales, con una visita adicional solo si la tendencia lo pide. El Plan Preventivo conserva lo que el monitoreo no cubre: la seguridad, la calibración, los respaldos y la limpieza.</p>
+          <p>Las cifras son conservadoras: SAP&nbsp;PM registra las horas por orden y no por operación, así que no incluyen lo que se ahorra en las ventanas al cambiar aceite y filtros solo cuando hace falta. El mayor beneficio en disponibilidad tampoco está en estas horas, sino en las fallas prolongadas: detectar a tiempo una falla como la de 2025, que dejó la unidad 72 días fuera de servicio, pesa más que todas las paradas programadas que se evitan <span class="etiqueta etiqueta--esp">Esperado</span>.</p>
+          <p class="fuente">Horas programadas, número y contenido de las órdenes (<i>Registro de órdenes de mantenimiento preventivo</i>, 2026) <span class="etiqueta etiqueta--doc">Documentado</span>. Se usan las horas programadas y no las reportadas, que solo registran el 19,7&nbsp;% de lo planeado. Paradas (<i>Registro histórico de variables operacionales</i>, 2026). Supuestos <span class="etiqueta etiqueta--pro">Propuesta</span>: las tareas Predictivas suman unas 34&nbsp;HH al año (ruta de vibraciones 12&nbsp;×&nbsp;1,5&nbsp;HH, muestras de aceite 4&nbsp;×&nbsp;0,5&nbsp;HH, termografía 4&nbsp;×&nbsp;2&nbsp;HH y descarga de eventos 12&nbsp;×&nbsp;0,5&nbsp;HH; unas 38&nbsp;HH el primer año, con muestreo mensual). Cada parada por el Preventivo del variador dura 6&nbsp;h, valor confirmado por el Supervisor de Mantenimiento y coherente con las paradas diurnas programadas del historiador, de 5,3 a 6,4&nbsp;h. Las cifras aplican cuando el criterio de temperatura del variador esté validado.</p>
         </div>
 
         <!-- Recolección y análisis -->
@@ -1090,15 +1282,15 @@
           <div class="revelar">
             <h3>Por qué SAP&nbsp;PM</h3>
             <p>
-              SAP&nbsp;PM es el módulo de mantenimiento de planta de SAP; la organización lo tiene implementado sobre SAP&nbsp;ECC. Se selecciona porque cubre, en un mismo sistema, la estructura del activo,
+              SAP&nbsp;PM es el módulo de Mantenimiento de planta de SAP; la organización lo tiene implementado sobre SAP&nbsp;ECC. Se selecciona porque cubre, en un mismo sistema, la estructura del activo,
               el registro de mediciones, los avisos y órdenes, la codificación de fallas, los repuestos y los costos. Esa combinación permite cerrar
-              el ciclo entre la alerta predictiva y la decisión de mantenimiento, y empezar a construir el historial de confiabilidad que hoy no existe. Así da soporte a la toma de decisiones y a la gestión de datos e información del activo que propone la serie ISO 55000 (ISO, 2024a, 2024b).
+              el ciclo entre la alerta Predictiva y la decisión de Mantenimiento, y empezar a construir el historial de confiabilidad que hoy no existe. Así da soporte a la toma de decisiones y a la gestión de datos e información del activo que propone la serie ISO 55000 (ISO, 2024a, 2024b).
             </p>
           </div>
           <aside class="revelar" aria-label="Alcance de la propuesta en SAP PM">
             <div class="aviso aviso--atencion">
               <span class="aviso__titulo">Alcance</span>
-              <p>Se describen objetos y funciones estándar de SAP&nbsp;PM. La versión instalada es SAP&nbsp;ECC, según el autor; su parametrización no se conoce en detalle ni se publica. El mantenimiento estándar de SAP&nbsp;ECC termina a finales de 2027, con extensión opcional hasta 2030 (SAP&nbsp;SE, s.&nbsp;f.). Los objetos de PM que usa la propuesta (ubicaciones técnicas, equipos, puntos de medida, avisos y órdenes) también existen en SAP&nbsp;S/4HANA, por lo que una migración no debería invalidarla. Las clases de aviso son las que usa la organización (M1 preventivo, M2 correctivo, M3 mejora); los códigos de transacción son de referencia.</p>
+              <p>Se describen objetos y funciones estándar de SAP&nbsp;PM. La versión instalada es SAP&nbsp;ECC. Las clases de aviso son las que usa la organización (M1 Preventivo, M2 Correctivo, M3 mejora); los códigos de transacción son de referencia.</p>
             </div>
             <div class="aviso">
               <span class="aviso__titulo">Límite del sistema</span>
@@ -1117,7 +1309,7 @@
               <tbody>
                 <tr><th scope="row">Estructura del activo</th><td>Ubicaciones técnicas y equipos jerárquicos</td><td>Modela la frontera de cinco bloques del FMEA, no solo la bomba</td></tr>
                 <tr><th scope="row">Registro de condición</th><td>Puntos de medida y documentos de medida</td><td>Recibe vibración, temperaturas, presiones y resultados de aceite</td></tr>
-                <tr><th scope="row">Mantenimiento basado en condición</th><td>Avisos, hojas de ruta y planes de mantenimiento</td><td>Convierte cada alerta validada en trabajo planificado</td></tr>
+                <tr><th scope="row">Mantenimiento Basado en Condición</th><td>Avisos, hojas de ruta y Planes de Mantenimiento</td><td>Convierte cada alerta validada en trabajo planificado</td></tr>
                 <tr><th scope="row">Codificación de fallas</th><td>Catálogos de parte objeto, daño, causa y actividad</td><td>Registra modo, causa y acción con códigos alineados a M01–M12 y a la taxonomía de ISO 14224 (ISO, 2016)</td></tr>
                 <tr><th scope="row">Repuestos</th><td>Integración con gestión de materiales: listas de materiales y reservas</td><td>Atiende la vulnerabilidad de repuestos del variador y de la bomba</td></tr>
                 <tr><th scope="row">Costos</th><td>Integración con control de costos en cada orden</td><td>Base para estimar el costo de indisponibilidad, hoy desconocido</td></tr>
@@ -1143,7 +1335,7 @@
                     <ol>
                       <li><span class="jerarquia__objeto">Ubicación técnica · bloque</span><code>…-ENE</code> Energía <span class="jerarquia__hijos">Equipos: celda, variador</span></li>
                       <li><span class="jerarquia__objeto">Ubicación técnica · bloque</span><code>…-CNV</code> Conversión <span class="jerarquia__hijos">Equipos: motor, acople, cámara de empuje</span></li>
-                      <li><span class="jerarquia__objeto">Ubicación técnica · bloque</span><code>…-HID</code> Hidráulica <span class="jerarquia__hijos">Equipos: cuerpos de bomba 1 y 2, filtro de succión, válvula de retención</span></li>
+                      <li><span class="jerarquia__objeto">Ubicación técnica · bloque</span><code>…-HID</code> Hidráulica <span class="jerarquia__hijos">Equipos: cuerpos de bomba 1 y 2, filtro de succión, válvula de retención (cheque)</span></li>
                       <li><span class="jerarquia__objeto">Ubicación técnica · bloque</span><code>…-MON</code> Monitoreo <span class="jerarquia__hijos">Equipos: transmisores y sensores</span></li>
                       <li><span class="jerarquia__objeto">Ubicación técnica · bloque</span><code>…-CTL</code> Control <span class="jerarquia__hijos">Equipos: PLC, HMI, comunicaciones</span></li>
                     </ol>
@@ -1165,15 +1357,53 @@
           <p class="fuente">Codificación de ejemplo: <span class="etiqueta etiqueta--pro">Propuesta</span>. Los códigos reales dependen de la estructura de ubicaciones técnicas de la organización.</p>
         </div>
 
+        <!-- Calidad de los datos de SAP PM -->
+        <div class="subseccion revelar">
+          <h3>Lo que muestran hoy los datos de SAP&nbsp;PM</h3>
+          <p>La integración solo funciona si SAP&nbsp;PM tiene datos confiables. La revisión de las órdenes Preventivas de 2026 y de los datos maestros de la unidad muestra que hoy no es así: el sistema registra el trabajo, pero no su costo ni su esfuerzo real, y no refleja los equipos instalados. Por eso la depuración de datos maestros (A02) es la primera actividad técnica del cronograma.</p>
+          <div class="cifras">
+            <div class="cifra">
+              <span class="cifra__valor">19,7 <span class="cifra__unidad">%</span></span>
+              <span class="cifra__texto">De las horas planeadas quedaron registradas como horas reales: 141,5 de 719,4 Horas-Hombre en las 32 órdenes de 2026.</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+            <div class="cifra">
+              <span class="cifra__valor">0</span>
+              <span class="cifra__texto">Costo real registrado en las órdenes Preventivas de la unidad.</span>
+              <span class="etiqueta etiqueta--doc">Documentado</span>
+            </div>
+            <div class="cifra">
+              <span class="cifra__valor">2 equipos</span>
+              <span class="cifra__texto">Con datos maestros que no coinciden con lo instalado: el motor principal y el variador.</span>
+              <span class="etiqueta etiqueta--doc">Documentado</span>
+            </div>
+          </div>
+          <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-calidad-sap">
+            <table class="tabla tabla--datos">
+              <caption id="cap-calidad-sap">Hallazgos de calidad de datos en SAP&nbsp;PM y su efecto en la integración.</caption>
+              <thead>
+                <tr><th scope="col">Hallazgo</th><th scope="col">Efecto en la integración</th><th scope="col">Actividad o indicador</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">En SAP&nbsp;PM, el motor principal y el variador figuran con otra marca y, en el caso del motor, con otra potencia. Los equipos instalados son el motor ABB de 2.500&nbsp;HP y el variador PowerFlex 6000T</th><td>Los avisos, el historial de fallas y las listas de materiales quedarían asociados a equipos que no están instalados; los repuestos se pedirían con referencias equivocadas</td><td>A02; K7; recomendación 8</td></tr>
+                <tr><th scope="row">Las ocho órdenes ejecutadas que no se cerraron tampoco tienen horas reales registradas; en total, las horas reales son el 19,7&nbsp;% de las planeadas</th><td>No se puede medir el esfuerzo real del Mantenimiento ni separar el Preventivo del Correctivo</td><td>K7, K11, K12</td></tr>
+                <tr><th scope="row">El costo real de las órdenes es cero. Los costos estimados no indican la moneda e incluyen un valor atípico: una orden de la bomba tiene un estimado miles de veces mayor que su costo planeado</th><td>No hay base para calcular el costo del ciclo de vida ni el beneficio económico del Predictivo: por eso los beneficios del portafolio se expresan sin cifras monetarias</td><td>Resultados esperados</td></tr>
+                <tr><th scope="row">Las tareas de medición del plan (parámetros de funcionamiento, eficiencia de la bomba, datos eléctricos del variador) no dejan valores recuperables en los datos exportados</th><td>Las mediciones que ya se hacen no forman una tendencia: deben registrarse como documentos de medida en los puntos de medida del equipo</td><td>A08; K1</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fuente">Fuente: órdenes Preventivas, hoja de ruta y datos maestros de la unidad en SAP&nbsp;PM (<i>Registro de órdenes de mantenimiento preventivo</i>, 2026), comparados con el análisis de criticidad (<i>Análisis de criticidad</i>, 2026) y el registro fotográfico del autor (Chavez Sandoval, 2026); análisis del autor <span class="etiqueta etiqueta--cal">Cálculo</span>. No se publican códigos de equipo, números de orden ni valores de costo.</p>
+        </div>
+
         <!-- Flujo de integración -->
         <div class="subseccion revelar">
           <h3>Flujo de integración: del sensor al cierre</h3>
-          <p>El flujo cruza tres ámbitos. La alerta pasa por la validación de un analista antes de crear el aviso, para controlar las falsas alarmas mientras se estabilizan los criterios. El cierre de cada orden alimenta los indicadores y la revisión del FMEA.</p>
+          <p>El flujo cruza tres ámbitos. Un Agente de IA analiza los datos, registra las mediciones y prepara el aviso, pero el aviso no se crea sin la aprobación del Supervisor de Mantenimiento, para controlar las falsas alarmas mientras se estabilizan los criterios. El cierre de cada orden alimenta los indicadores y la revisión del FMEA.</p>
 
           <figure class="flujo">
             <svg class="flujo__svg" viewBox="0 0 1000 440" role="img" aria-labelledby="flujo-titulo flujo-desc">
               <title id="flujo-titulo">Flujo de integración entre el monitoreo de condición y SAP PM</title>
-              <desc id="flujo-desc">Tres carriles. Campo: sensores, rutas y laboratorio; PLC, SCADA e historiador. Análisis de condición: tendencia y reglas; validación del analista. SAP PM: documento de medida, aviso, orden de trabajo, ejecución y cierre, historial y KPIs, y revisión del FMEA, que retroalimenta las reglas de análisis como mejora continua.</desc>
+              <desc id="flujo-desc">Tres carriles. Campo: sensores, rutas y laboratorio; PLC, SCADA e historiador. Análisis de condición: Agente de IA con tendencia y reglas; validación humana. SAP PM: documento de medida, aviso, orden de trabajo, ejecución y cierre, historial y KPIs, y revisión del FMEA, que retroalimenta las reglas de análisis como mejora continua.</desc>
               <defs>
                 <marker id="flujo-flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
                   <path d="M0 0L10 5L0 10z" class="flujo__punta"/>
@@ -1188,7 +1418,7 @@
                 <text class="flujo__carril-sub" x="20" y="74">Señales existentes</text>
                 <text class="flujo__carril-titulo" x="20" y="160">Análisis de</text>
                 <text class="flujo__carril-titulo" x="20" y="178">condición</text>
-                <text class="flujo__carril-sub" x="20" y="196">Historiador / software</text>
+                <text class="flujo__carril-sub" x="20" y="196">Historiador · Agente de IA</text>
                 <text class="flujo__carril-titulo" x="20" y="322">SAP PM</text>
                 <text class="flujo__carril-sub" x="20" y="340">Gestión del trabajo</text>
 
@@ -1209,8 +1439,8 @@
 
                 <g class="flujo__nodo"><rect x="140" y="36" width="120" height="48" rx="8"/><text x="200" y="56"><tspan class="flujo__num">01</tspan> Sensores,</text><text x="200" y="73">rutas y laboratorio</text></g>
                 <g class="flujo__nodo"><rect x="285" y="36" width="120" height="48" rx="8"/><text x="345" y="56"><tspan class="flujo__num">02</tspan> PLC, SCADA</text><text x="345" y="73">e historiador</text></g>
-                <g class="flujo__nodo"><rect x="430" y="146" width="120" height="48" rx="8"/><text x="490" y="166"><tspan class="flujo__num">03</tspan> Tendencia</text><text x="490" y="183">y reglas</text></g>
-                <g class="flujo__nodo flujo__nodo--humano"><rect x="575" y="146" width="120" height="48" rx="8"/><text x="635" y="166"><tspan class="flujo__num">04</tspan> Validación</text><text x="635" y="183">del analista</text></g>
+                <g class="flujo__nodo"><rect x="430" y="146" width="120" height="48" rx="8"/><text x="490" y="166"><tspan class="flujo__num">03</tspan> Agente de IA:</text><text x="490" y="183">tendencia y reglas</text></g>
+                <g class="flujo__nodo flujo__nodo--humano"><rect x="575" y="146" width="120" height="48" rx="8"/><text x="635" y="166"><tspan class="flujo__num">04</tspan> Validación</text><text x="635" y="183">humana</text></g>
                 <g class="flujo__nodo flujo__nodo--sap"><rect x="575" y="266" width="120" height="48" rx="8"/><text x="635" y="286"><tspan class="flujo__num">05</tspan> Documento</text><text x="635" y="303">de medida</text></g>
                 <g class="flujo__nodo flujo__nodo--sap"><rect x="720" y="266" width="120" height="48" rx="8"/><text x="780" y="286"><tspan class="flujo__num">06</tspan> Aviso</text><text x="780" y="303">M1 · M2 · M3</text></g>
                 <g class="flujo__nodo flujo__nodo--sap"><rect x="865" y="266" width="120" height="48" rx="8"/><text x="925" y="286"><tspan class="flujo__num">07</tspan> Orden</text><text x="925" y="303">de trabajo</text></g>
@@ -1223,18 +1453,18 @@
           </figure>
 
           <ol class="pasos-eam">
-            <li><strong>Captura</strong>Señales continuas del PLC, rutas de vibración y termografía, y muestras de aceite.<span class="pasos-eam__meta">Operación y técnicos de ruta</span></li>
+            <li><strong>Captura</strong>Señales continuas del PLC, rutas de vibración y termografía, y muestras de aceite.<span class="pasos-eam__meta">Operación y Técnicos de Mantenimiento</span></li>
             <li><strong>Almacenamiento</strong>El historiador guarda cada variable con la misma etiqueta del activo que usa SAP&nbsp;PM.<span class="pasos-eam__meta">Automatización</span></li>
-            <li><strong>Tendencia y reglas</strong>El software compara con la línea base y aplica las reglas de correlación.<span class="pasos-eam__meta">Historiador o software de condición</span></li>
-            <li><strong>Validación</strong>El analista confirma la alerta o la descarta como falsa alarma, y deja registro en ambos casos.<span class="pasos-eam__meta">Analista de condición</span></li>
-            <li><strong>Documento de medida</strong>El valor o la valoración se registra en el punto de medida del equipo.<span class="pasos-eam__meta">Analista · <code>IK11</code></span></li>
-            <li><strong>Aviso</strong>Aviso con síntoma, modo de falla probable y prioridad según la criticidad: M1 (preventivo) para una alerta predictiva, M2 (correctivo) para una falla y M3 (mejora) para los cambios que surgen de la revisión del FMEA.<span class="pasos-eam__meta">Analista o supervisor · <code>IW21</code></span></li>
+            <li><strong>Tendencia y reglas</strong>El Agente de IA valida la calidad de los datos, compara con la línea base y aplica las reglas de correlación.<span class="pasos-eam__meta">Agente de IA</span></li>
+            <li><strong>Validación</strong>El Supervisor de Mantenimiento confirma la alerta o la descarta como falsa alarma; el Agente deja registro en ambos casos.<span class="pasos-eam__meta">Supervisor de Mantenimiento</span></li>
+            <li><strong>Documento de medida</strong>El Agente registra el valor o la valoración en el punto de medida del equipo.<span class="pasos-eam__meta">Agente de IA · <code>IK11</code></span></li>
+            <li><strong>Aviso</strong>Aviso con síntoma, modo de falla probable y prioridad según la criticidad: M1 (Preventivo) para una alerta Predictiva, M2 (Correctivo) para una falla y M3 (mejora) para los cambios que surgen de la revisión del FMEA. El Agente lo prepara y el Supervisor de Mantenimiento lo aprueba antes de crearlo.<span class="pasos-eam__meta">Agente de IA y Supervisor de Mantenimiento · <code>IW21</code></span></li>
             <li><strong>Orden de trabajo</strong>Operaciones de la hoja de ruta asociada al modo, materiales reservados y recursos.<span class="pasos-eam__meta">Planificador · <code>IW31</code></span></li>
-            <li><strong>Ejecución y cierre</strong>Notificación de tiempos y cierre con parte objeto, daño, causa, actividad y tiempo fuera de servicio.<span class="pasos-eam__meta">Ejecutor y supervisor · <code>IW41</code></span></li>
-            <li><strong>Historial y KPIs</strong>Las listas de avisos y órdenes alimentan los indicadores de la sección de resultados.<span class="pasos-eam__meta">Planificador · <code>IW29</code> · <code>IW39</code></span></li>
-            <li><strong>Revisión del FMEA</strong>Las causas confirmadas ajustan la ocurrencia, la detección y las reglas de alerta.<span class="pasos-eam__meta">Ingeniería de confiabilidad</span></li>
+            <li><strong>Ejecución y cierre</strong>Notificación de tiempos y cierre con parte objeto, daño, causa, actividad y tiempo fuera de servicio. El Agente consolida los partes del Técnico de Mantenimiento para que la notificación registre las horas reales.<span class="pasos-eam__meta">Técnicos de Mantenimiento, Supervisor de Mantenimiento y Agente de IA · <code>IW41</code></span></li>
+            <li><strong>Historial y KPIs</strong>Las listas de avisos y órdenes alimentan los indicadores de la sección de resultados.<span class="pasos-eam__meta">Agente de IA y Planificador · <code>IW29</code> · <code>IW39</code></span></li>
+            <li><strong>Revisión del FMEA</strong>Las causas confirmadas ajustan la ocurrencia, la detección y las reglas de alerta.<span class="pasos-eam__meta">Ingenieros de Confiabilidad</span></li>
           </ol>
-          <p class="fuente">Flujo y roles: <span class="etiqueta etiqueta--pro">Propuesta</span>. Clases de aviso M1, M2 y M3: las que usa la organización, según el autor. Los códigos en monoespaciada son transacciones de referencia de SAP GUI en SAP&nbsp;ECC; su uso depende de la parametrización y las autorizaciones de la organización.</p>
+          <p class="fuente">Flujo y roles: <span class="etiqueta etiqueta--pro">Propuesta</span>. Uso de un Agente de IA: decisión de la organización, según el autor <span class="etiqueta etiqueta--doc">Documentado</span>; su alcance y sus controles: <span class="etiqueta etiqueta--pro">Propuesta</span>. Clases de aviso M1, M2 y M3: las que usa la organización, según el autor. Los códigos en monoespaciada son transacciones de referencia de SAP GUI en SAP&nbsp;ECC; su uso depende de la parametrización y las autorizaciones de la organización.</p>
 
           <article class="aviso-sap" aria-labelledby="aviso-sap-titulo">
             <header class="aviso-sap__cabecera">
@@ -1249,7 +1479,8 @@
               <div><dt>Síntoma</dt><dd>Componentes 1X y 2X del espectro en aumento frente a la línea base</dd></div>
               <div><dt>Modo probable</dt><dd>M01 · Desalineación o daño del acople</dd></div>
               <div><dt>Acción sugerida</dt><dd>Hoja de ruta de verificación de alineación y termografía del acople</dd></div>
-              <div><dt>Respaldo</dt><dd>Documento de medida de la ruta espectral y validación del analista</dd></div>
+              <div><dt>Respaldo</dt><dd>Documento de medida de la ruta espectral y diagnóstico del Especialista</dd></div>
+              <div><dt>Elaboración</dt><dd>Borrador del Agente de IA, aprobado por el Supervisor de Mantenimiento</dd></div>
             </dl>
           </article>
         </div>
@@ -1257,7 +1488,7 @@
         <!-- Requisitos -->
         <div class="subseccion revelar">
           <h3>Requisitos de integración</h3>
-          <p>Diez requisitos agrupados en datos maestros, proceso, aspectos técnicos y organización. Sin ellos, la alerta no llega al aviso o el cierre no deja información útil.</p>
+          <p>Once requisitos agrupados en datos maestros, proceso, aspectos técnicos y organización. Sin ellos, la alerta no llega al aviso o el cierre no deja información útil.</p>
           <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-requisitos">
             <table class="tabla">
               <caption id="cap-requisitos">Requisitos de integración entre el monitoreo de condición y SAP PM.</caption>
@@ -1268,11 +1499,12 @@
                 <tr><th scope="row" class="num">I03</th><td>Puntos de medida por variable, con unidad y rango coherentes</td><td class="etiqueta-bloque">Datos maestros</td></tr>
                 <tr><th scope="row" class="num">I04</th><td>Catálogos de fallas alineados con los modos M01 a M12</td><td class="etiqueta-bloque">Datos maestros</td></tr>
                 <tr><th scope="row" class="num">I05</th><td>Hojas de ruta con la respuesta a cada tipo de alerta</td><td class="etiqueta-bloque">Datos maestros</td></tr>
-                <tr><th scope="row" class="num">I06</th><td>Reglas de alerta y responsable de validarlas</td><td class="etiqueta-bloque">Proceso</td></tr>
+                <tr><th scope="row" class="num">I06</th><td>Reglas de alerta del Agente y responsable humano de validarlas</td><td class="etiqueta-bloque">Proceso</td></tr>
                 <tr><th scope="row" class="num">I07</th><td>Mecanismo para transferir mediciones o alertas a SAP&nbsp;PM</td><td class="etiqueta-bloque">Técnico</td></tr>
-                <tr><th scope="row" class="num">I08</th><td>Seguridad: usuarios de interfaz, permisos y separación entre la red de control y la corporativa</td><td class="etiqueta-bloque">Técnico</td></tr>
+                <tr><th scope="row" class="num">I08</th><td>Seguridad: usuarios de interfaz y del Agente con permisos mínimos, y separación entre la red de control y la corporativa</td><td class="etiqueta-bloque">Técnico</td></tr>
                 <tr><th scope="row" class="num">I09</th><td>Registro obligatorio de modo, causa y tiempo fuera de servicio al cerrar la orden</td><td class="etiqueta-bloque">Proceso</td></tr>
-                <tr><th scope="row" class="num">I10</th><td>Roles definidos: analista de condición, planificador, supervisor y ejecutor</td><td class="etiqueta-bloque">Organización</td></tr>
+                <tr><th scope="row" class="num">I10</th><td>Roles definidos: Agente de IA, Especialistas de condición, Planificador, Supervisor de Mantenimiento y Técnicos de Mantenimiento</td><td class="etiqueta-bloque">Organización</td></tr>
+                <tr><th scope="row" class="num">I11</th><td>Gobierno del Agente de IA: registro auditable de sus acciones, versión de las reglas y del modelo, y gestión del cambio</td><td class="etiqueta-bloque">Organización</td></tr>
               </tbody>
             </table>
           </div>
@@ -1304,15 +1536,19 @@
             <section class="tecnico" aria-labelledby="tecnico-intercambio">
               <h4 id="tecnico-intercambio">Intercambio de información</h4>
               <ol class="opciones">
-                <li><span class="opciones__letra">A</span><div><strong>Registro manual asistido</strong>El analista registra el documento de medida y el aviso. <em>Piloto.</em></div></li>
-                <li><span class="opciones__letra">B</span><div><strong>Carga programada</strong>Exportación periódica de resultados del historiador a SAP&nbsp;PM por una interfaz estándar de SAP&nbsp;ECC. <em>Operación.</em></div></li>
-                <li><span class="opciones__letra">C</span><div><strong>Integración automática</strong>Una capa intermedia crea documentos de medida o avisos al superar criterios estabilizados. <em>Mejora posterior.</em></div></li>
+                <li><span class="opciones__letra">A</span><div><strong>Registro asistido por el Agente</strong>El Agente prepara el documento de medida y el aviso; el Supervisor de Mantenimiento aprueba cada registro. <em>Piloto.</em></div></li>
+                <li><span class="opciones__letra">B</span><div><strong>Carga programada</strong>El Agente registra los documentos de medida por una interfaz estándar de SAP&nbsp;ECC; los avisos siguen con aprobación. <em>Operación.</em></div></li>
+                <li><span class="opciones__letra">C</span><div><strong>Integración automática</strong>El Agente crea avisos sin aprobación previa, solo con criterios estabilizados y K8 estable. <em>Mejora posterior.</em></div></li>
               </ol>
             </section>
           </div>
           <div class="aviso">
             <span class="aviso__titulo">Principio de seguridad</span>
-            <p>La red de control del PLC y del variador no se conecta directamente con SAP. Los datos pasan por el historiador o por una zona intermedia. Las interfaces específicas hacia SAP&nbsp;ECC dependen de la arquitectura de TI de la organización, que no se publica.</p>
+            <p>La red de control del PLC y del variador no se conecta directamente con SAP. Los datos pasan por el historiador o por una zona intermedia. Las interfaces específicas hacia SAP&nbsp;ECC dependen de la arquitectura de TI de la organización.</p>
+          </div>
+          <div class="aviso">
+            <span class="aviso__titulo">Agente de IA: alcance y controles</span>
+            <p>La organización decidió que un Agente de IA asuma el registro y el análisis de los datos, así como los registros en SAP&nbsp;PM <span class="etiqueta etiqueta--doc">Documentado</span>. El plan lo delimita así <span class="etiqueta etiqueta--pro">Propuesta</span>: lee el historiador desde la zona intermedia y nunca escribe en la red de control; usa un usuario de SAP con permisos mínimos para documentos de medida, borradores de aviso y notificaciones; deja un registro auditable de cada acción; opera en una plataforma aprobada por la organización, sin enviar datos operativos a servicios no autorizados, y cualquier cambio de reglas o de modelo se prueba antes de usarlo. El Agente registra y propone; las personas deciden. El diagnóstico del espectro de vibración y de la termografía sigue a cargo de Especialistas calificados.</p>
           </div>
           <p class="fuente">Aspectos técnicos: <span class="etiqueta etiqueta--pro">Propuesta</span>. Señales existentes: <span class="etiqueta etiqueta--doc">Documentado</span>.</p>
 
@@ -1324,7 +1560,7 @@
                 <tr><th scope="row" class="num">0–2</th><td>Sensores, PLC y variador</td><td>Redes industriales de campo, como Modbus&nbsp;TCP, EtherNet/IP o PROFINET</td><td>Medir, proteger y controlar en tiempo real</td></tr>
                 <tr><th scope="row" class="num">2–3</th><td>Historiador de proceso</td><td>OPC&nbsp;UA, estándar abierto e independiente del fabricante, con autenticación y cifrado (IEC, 2025)</td><td>Registrar tendencias y calcular indicadores de condición</td></tr>
                 <tr><th scope="row" class="num">3</th><td>Zona intermedia</td><td>Réplica del historiador u OPC&nbsp;UA a través de un cortafuegos; ningún flujo directo entre la red de control y la corporativa</td><td>Separar zonas y controlar los conductos entre ellas (IEC, 2020)</td></tr>
-                <tr><th scope="row" class="num">4</th><td>SAP&nbsp;ECC (PM)</td><td>Interfaces estándar de SAP&nbsp;ECC: BAPI/RFC, IDoc o servicios web; en el piloto, registro manual</td><td>Crear documentos de medida y avisos; planificar órdenes</td></tr>
+                <tr><th scope="row" class="num">4</th><td>SAP&nbsp;ECC (PM)</td><td>Interfaces estándar de SAP&nbsp;ECC: BAPI/RFC, IDoc o servicios web; en el piloto, registro del Agente con aprobación humana</td><td>Crear documentos de medida y avisos; planificar órdenes</td></tr>
               </tbody>
             </table>
           </div>
@@ -1340,11 +1576,17 @@
             <li><span class="leyenda-gantt__marca" data-grupo="implementacion"></span>Implementación</li>
             <li><span class="leyenda-gantt__marca" data-grupo="operacion"></span>Operación</li>
             <li><span class="leyenda-gantt__hito"></span>Revisión de desempeño</li>
+            <li><span class="leyenda-gantt__ventana"></span>Ventana del Preventivo actual</li>
           </ul>
           <div class="grafico-envoltura" tabindex="0" role="region" aria-label="Diagrama de Gantt; se desplaza horizontalmente en pantallas pequeñas">
-            <svg class="gantt" viewBox="0 0 1000 456" role="img" aria-labelledby="gantt-titulo gantt-desc">
+            <svg class="gantt" viewBox="0 0 1000 480" role="img" aria-labelledby="gantt-titulo gantt-desc">
               <title id="gantt-titulo">Diagrama de Gantt de la implementación, 52 semanas</title>
-              <desc id="gantt-desc">Preparación: A01 semanas 1 a 2, A02 1 a 4, A03 2 a 6, A04 3 a 6, A05 5 a 8. Implementación: A06 7 a 14, A07 9 a 16, A08 10 a 16, A09 14 a 20, A10 18 a 24, A11 20 a 24. Operación: A12 semanas 24 a 52, con revisiones de desempeño A13 en las semanas 26 y 52. La tabla siguiente contiene las dependencias.</desc>
+              <desc id="gantt-desc">Preparación: A01 semanas 1 a 2, A02 1 a 4, A03 2 a 6, A04 3 a 6, A05 5 a 8. Implementación: A06 7 a 14, A07 9 a 16, A08 10 a 16, A09 14 a 20, A10 18 a 24, A11 20 a 24. Operación: A12 semanas 24 a 52, con revisiones de desempeño A13 en las semanas 26 y 52. Líneas verticales en las semanas 13, 28 y 41 marcan las ventanas del Plan Preventivo actual, suponiendo que la semana 1 es la primera de enero. La tabla siguiente contiene las dependencias.</desc>
+              <g class="gantt__ventanas" aria-hidden="true">
+                <line x1="473.46" y1="48" x2="473.46" y2="446"/><text x="473.46" y="468">S13 · marzo</text>
+                <line x1="669.62" y1="48" x2="669.62" y2="446"/><text x="669.62" y="468">S28 · julio</text>
+                <line x1="839.62" y1="48" x2="839.62" y2="446"/><text x="839.62" y="468">S41 · octubre</text>
+              </g>
               <g class="gantt__eje" aria-hidden="true">
                 <text class="gantt__titulo-eje" x="300" y="40">Semana</text>
                 <line x1="310" y1="48" x2="310" y2="446"/>
@@ -1395,7 +1637,7 @@
                 <rect class="gantt__barra" data-grupo="implementacion" x="427.69" y="272" width="91.54" height="18" rx="4"/>
                 <text class="gantt__rango" x="525" y="286">S10–16</text>
 
-                <text class="gantt__etiqueta" x="16" y="316"><tspan class="gantt__id">A09</tspan> Interfaz monitoreo → SAP PM</text>
+                <text class="gantt__etiqueta" x="16" y="316"><tspan class="gantt__id">A09</tspan> Agente de IA e interfaz SAP PM</text>
                 <rect class="gantt__barra" data-grupo="implementacion" x="480" y="302" width="91.54" height="18" rx="4"/>
                 <text class="gantt__rango" x="577" y="316">S14–20</text>
 
@@ -1413,7 +1655,7 @@
 
                 <text class="gantt__etiqueta" x="16" y="436"><tspan class="gantt__id">A13</tspan> Revisiones de desempeño</text>
                 <path class="gantt__hito" d="M650 419L658 427L650 435L642 427z"/>
-                <text class="gantt__rango" x="664" y="431">S26</text>
+                <text class="gantt__rango" x="636" y="431" text-anchor="end">S26</text>
                 <path class="gantt__hito" d="M990 419L998 427L990 435L982 427z"/>
                 <text class="gantt__rango" x="976" y="431" text-anchor="end">S52</text>
               </g>
@@ -1431,20 +1673,30 @@
                   <tr><th scope="row">A02</th><td>Depuración de datos maestros y jerarquía del activo en SAP&nbsp;PM</td><td>Preparación</td><td class="num">1–4</td><td>A01</td></tr>
                   <tr><th scope="row">A03</th><td>Recolección del historial y línea base de los KPIs</td><td>Preparación</td><td class="num">2–6</td><td>A01</td></tr>
                   <tr><th scope="row">A04</th><td>Taller de validación del FMEA</td><td>Preparación</td><td class="num">3–6</td><td>A03</td></tr>
-                  <tr><th scope="row">A05</th><td>Definición de técnicas, puntos de medición y criterios de alerta</td><td>Preparación</td><td class="num">5–8</td><td>A04</td></tr>
+                  <tr><th scope="row">A05</th><td>Definición de técnicas, puntos de medición y criterios de alerta, incluidas la categoría, el soporte y las zonas de severidad de vibración</td><td>Preparación</td><td class="num">5–8</td><td>A04</td></tr>
                   <tr><th scope="row">A06</th><td>Adquisición e instalación de sensores y rutas complementarias</td><td>Implementación</td><td class="num">7–14</td><td>A05</td></tr>
-                  <tr><th scope="row">A07</th><td>Configuración del historiador y de la adquisición de datos</td><td>Implementación</td><td class="num">9–16</td><td>A05</td></tr>
+                  <tr><th scope="row">A07</th><td>Configuración del historiador, de la adquisición de datos y del acceso del Agente de IA</td><td>Implementación</td><td class="num">9–16</td><td>A05</td></tr>
                   <tr><th scope="row">A08</th><td>Configuración de SAP&nbsp;PM: puntos de medida, catálogos, hojas de ruta y planes</td><td>Implementación</td><td class="num">10–16</td><td>A02, A05</td></tr>
-                  <tr><th scope="row">A09</th><td>Interfaz monitoreo → SAP&nbsp;PM (opción A en el piloto, B en operación)</td><td>Implementación</td><td class="num">14–20</td><td>A07, A08</td></tr>
-                  <tr><th scope="row">A10</th><td>Piloto y ajuste de alertas</td><td>Implementación</td><td class="num">18–24</td><td>A06, A09</td></tr>
-                  <tr><th scope="row">A11</th><td>Capacitación de operación, mantenimiento y planificación</td><td>Implementación</td><td class="num">20–24</td><td>A08</td></tr>
+                  <tr><th scope="row">A09</th><td>Agente de IA e interfaz con SAP&nbsp;PM (opción A en el piloto, B en operación)</td><td>Implementación</td><td class="num">14–20</td><td>A07, A08</td></tr>
+                  <tr><th scope="row">A10</th><td>Piloto y ajuste de las alertas y del Agente de IA</td><td>Implementación</td><td class="num">18–24</td><td>A06, A09</td></tr>
+                  <tr><th scope="row">A11</th><td>Capacitación de operación, Mantenimiento y planificación, y de quienes aprueban las propuestas del Agente</td><td>Implementación</td><td class="num">20–24</td><td>A08</td></tr>
                   <tr><th scope="row">A12</th><td>Operación y seguimiento de KPIs</td><td>Operación</td><td class="num">24–52</td><td>A10</td></tr>
                   <tr><th scope="row">A13</th><td>Revisiones de desempeño (mes 6 y mes 12)</td><td>Operación</td><td class="num">26 y 52</td><td>A12</td></tr>
                 </tbody>
               </table>
             </div>
           </details>
-          <p class="fuente">Actividades, duraciones y dependencias: <span class="etiqueta etiqueta--pro">Propuesta</span>, a validar con las áreas de operación, mantenimiento, automatización y TI.</p>
+          <p class="fuente">Actividades, duraciones y dependencias: <span class="etiqueta etiqueta--pro">Propuesta</span>, a validar con las áreas de operación, Mantenimiento, automatización y TI.</p>
+
+          <h4>Coordinación con el Plan Preventivo actual</h4>
+          <p>En 2026, las órdenes Preventivas de la bomba, de los motores, de la instrumentación y del PLC se concentraron en tres ventanas: finales de marzo, mediados de julio y comienzos de octubre. El variador tuvo órdenes casi todos los meses y el transformador, dos en el año <span class="etiqueta etiqueta--doc">Documentado</span>. Si el programa empieza en enero, esas ventanas caen en las semanas 13, 28 y 41, y el cronograma las aprovecha así <span class="etiqueta etiqueta--pro">Propuesta</span>:</p>
+          <ul class="reglas">
+            <li><strong>Semana 13, durante A06.</strong> Instalar los sensores que requieran detener la unidad y tomar la primera muestra de aceite de la cámara de empuje con el equipo ya intervenido.</li>
+            <li><strong>Semana 28, después del piloto.</strong> Hacer la termografía con carga la semana anterior, para orientar el trabajo de la parada; probar la válvula de retención o cheque (M11) durante la parada y aplicar a la hoja de ruta los primeros ajustes que deje la revisión del mes 6.</li>
+            <li><strong>Semana 41, en operación.</strong> Pasar el cambio de aceite de la cámara de empuje de calendario a condición, si los resultados de T2 lo respaldan.</li>
+            <li><strong>Órdenes del variador.</strong> Mientras se valida el criterio de temperatura, descargar en ellas los registros de eventos de T5. Cuando la tendencia lo respalde, su servicio pasa a las tres ventanas y la descarga de T5 se hace en la ruta mensual de vibraciones, sin desplazamientos adicionales.</li>
+          </ul>
+          <p class="fuente">Ventanas: fechas de las órdenes Preventivas de 2026 (<i>Registro de órdenes de mantenimiento preventivo</i>, 2026). La correspondencia con las semanas supone un inicio en enero y debe ajustarse a la fecha real de arranque.</p>
         </div>
       </div>
     </section>
@@ -1457,7 +1709,7 @@
         <header class="seccion__cabecera">
           <span class="seccion__numero">06 · Resultados</span>
           <h2 class="seccion__titulo" id="titulo-resultados">¿Cómo saber si la estrategia funciona?</h2>
-          <p class="entradilla">Doce indicadores miden el programa predictivo, la integración con SAP&nbsp;PM y la eficiencia del activo. Hoy solo hay datos reales puntuales: la línea base se construye con la implementación. Por eso esta sección separa lo medido, lo simulado y lo esperado.</p>
+          <p class="entradilla">Doce indicadores miden el programa Predictivo, la integración con SAP&nbsp;PM y la eficiencia del activo. Hoy solo hay datos reales puntuales: la línea base se construye con la implementación. Por eso esta sección separa lo medido, lo simulado y lo esperado.</p>
         </header>
 
         <ul class="leyenda-evidencia revelar" aria-label="Tipos de resultado de esta sección">
@@ -1474,13 +1726,14 @@
 
           <div class="kpis">
             <section class="kpis__grupo" aria-labelledby="kpi-g1">
-              <h4 class="kpis__titulo" id="kpi-g1">Programa predictivo <span>K1–K4</span></h4>
+              <h4 class="kpis__titulo" id="kpi-g1">Programa Predictivo <span>K1–K4</span></h4>
               <article class="kpi">
                 <h5 class="kpi__nombre"><span class="kpi__id">K1</span> Cumplimiento del programa de monitoreo</h5>
                 <p class="kpi__formula">Mediciones ejecutadas ÷ mediciones planificadas × 100</p>
                 <dl class="kpi__datos">
                   <div><dt>Fuente</dt><dd>Órdenes de ruta en SAP&nbsp;PM</dd></div>
                   <div><dt>Línea base</dt><dd class="kpi__pendiente">Por establecer</dd></div>
+                  <div><dt>Referencia</dt><dd><strong>93,8&nbsp;%</strong> del programa Preventivo ejecutado en 2026 <span class="etiqueta etiqueta--cal">Cálculo</span></dd></div>
                   <div><dt>Meta</dt><dd><strong>≥ 95&nbsp;%</strong></dd></div>
                 </dl>
               </article>
@@ -1489,7 +1742,7 @@
                 <p class="kpi__formula">Modos con NPR ≥ 250 con técnica o estrategia asignada ÷ modos con NPR ≥ 250 × 100</p>
                 <dl class="kpi__datos">
                   <div><dt>Fuente</dt><dd>Matriz FMEA</dd></div>
-                  <div><dt>Valor del plan</dt><dd><strong>100&nbsp;%</strong>: 4 con técnica predictiva y 2 con otra estrategia <span class="etiqueta etiqueta--cal">Cálculo</span></dd></div>
+                  <div><dt>Valor del plan</dt><dd><strong>100&nbsp;%</strong>: 4 con técnica Predictiva y 2 con otra estrategia <span class="etiqueta etiqueta--cal">Cálculo</span></dd></div>
                   <div><dt>Meta</dt><dd><strong>100&nbsp;%</strong> en cada revisión del FMEA</dd></div>
                 </dl>
               </article>
@@ -1539,6 +1792,7 @@
                 <dl class="kpi__datos">
                   <div><dt>Fuente</dt><dd>Catálogos de falla en SAP&nbsp;PM</dd></div>
                   <div><dt>Línea base</dt><dd class="kpi__pendiente">Por establecer</dd></div>
+                  <div><dt>Referencia</dt><dd>En 2026 se cerraron 22 de 32 órdenes Preventivas, y las horas reales registradas fueron el 19,7&nbsp;% de las planeadas <span class="etiqueta etiqueta--cal">Cálculo</span></dd></div>
                   <div><dt>Meta</dt><dd><strong>≥ 90&nbsp;%</strong></dd></div>
                 </dl>
               </article>
@@ -1546,7 +1800,7 @@
                 <h5 class="kpi__nombre"><span class="kpi__id">K8</span> Falsas alarmas</h5>
                 <p class="kpi__formula">Alertas descartadas ÷ alertas emitidas × 100</p>
                 <dl class="kpi__datos">
-                  <div><dt>Fuente</dt><dd>Registro del analista</dd></div>
+                  <div><dt>Fuente</dt><dd>Registro del Agente y de la validación</dd></div>
                   <div><dt>Línea base</dt><dd class="kpi__pendiente">Proceso nuevo</dd></div>
                   <div><dt>Meta</dt><dd><strong>≤ 20&nbsp;%</strong> al cierre del primer año</dd></div>
                 </dl>
@@ -1584,7 +1838,7 @@
               </article>
               <article class="kpi">
                 <h5 class="kpi__nombre"><span class="kpi__id">K12</span> Correctivo no planificado</h5>
-                <p class="kpi__formula">Horas de correctivo no planificado ÷ horas de mantenimiento × 100</p>
+                <p class="kpi__formula">Horas de Correctivo no planificado ÷ horas de Mantenimiento × 100</p>
                 <dl class="kpi__datos">
                   <div><dt>Fuente</dt><dd>Órdenes por clase en SAP&nbsp;PM</dd></div>
                   <div><dt>Línea base</dt><dd class="kpi__pendiente">Por establecer</dd></div>
@@ -1623,7 +1877,7 @@
             </div>
             <div class="cifra">
               <span class="cifra__valor">4 de 6</span>
-              <span class="cifra__texto">Modos con NPR ≥ 250 cubiertos por una técnica predictiva; M09 y M10 requieren otra estrategia.</span>
+              <span class="cifra__texto">Modos con NPR ≥ 250 cubiertos por una técnica Predictiva; M09 y M10 requieren otra estrategia.</span>
               <span class="etiqueta etiqueta--cal">Cálculo</span>
             </div>
           </div>
@@ -1742,6 +1996,73 @@
             </table>
           </div>
           <p class="fuente">Fuentes: análisis de criticidad del activo (<i>Análisis de criticidad</i>, 2026), registro fotográfico del autor, 15 de diciembre de 2026 (Chavez Sandoval, 2026) e historiador de la unidad, julio a diciembre de 2026 (<i>Registro histórico de variables operacionales</i>, 2026).</p>
+        </div>
+
+        <!-- Cumplimiento del programa preventivo 2026 -->
+        <div class="subseccion revelar">
+          <h3>Cumplimiento del programa Preventivo en 2026</h3>
+          <p>SAP&nbsp;PM registra las órdenes Preventivas de 2026 de la unidad y de sus dos unidades gemelas, que comparten el diseño y el plan. Es el primer indicador del portafolio calculado con órdenes reales: mide la capacidad actual de ejecutar un programa y sirve de referencia para el cumplimiento del programa de monitoreo (K1).</p>
+          <div class="cifras">
+            <div class="cifra">
+              <span class="cifra__valor">93,8 <span class="cifra__unidad">%</span></span>
+              <span class="cifra__texto">De las órdenes Preventivas de P-077J ejecutadas: 30 de 32.</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+            <div class="cifra">
+              <span class="cifra__valor">22 de 32</span>
+              <span class="cifra__texto">Órdenes cerradas. Las otras ocho se ejecutaron, pero quedaron en un estado intermedio y sin horas reales registradas.</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+            <div class="cifra">
+              <span class="cifra__valor">9 de 11</span>
+              <span class="cifra__texto">Órdenes del variador ejecutadas: es el equipo con más órdenes y el de menor cumplimiento en la unidad.</span>
+              <span class="etiqueta etiqueta--cal">Cálculo</span>
+            </div>
+          </div>
+
+          <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-cumplimiento-unidades">
+            <table class="tabla tabla--cumplimiento">
+              <caption id="cap-cumplimiento-unidades">Órdenes Preventivas programadas y ejecutadas en 2026, por unidad.</caption>
+              <thead>
+                <tr><th scope="col">Unidad</th><th scope="col" class="num">Programadas</th><th scope="col" class="num">Ejecutadas</th><th scope="col" class="col-barra">Cumplimiento</th></tr>
+              </thead>
+              <tbody>
+                <tr class="destacada"><th scope="row">P-077J (unidad de estudio)</th><td class="num">32</td><td class="num">30</td><td><span class="num">93,8&nbsp;%</span><span class="barra-pct" aria-hidden="true"><span style="--pct: 93.8"></span></span></td></tr>
+                <tr><th scope="row">Unidad gemela A</th><td class="num">37</td><td class="num">24</td><td><span class="num">64,9&nbsp;%</span><span class="barra-pct" aria-hidden="true"><span style="--pct: 64.9"></span></span></td></tr>
+                <tr><th scope="row">Unidad gemela B</th><td class="num">48</td><td class="num">43</td><td><span class="num">89,6&nbsp;%</span><span class="barra-pct" aria-hidden="true"><span style="--pct: 89.6"></span></span></td></tr>
+                <tr><th scope="row">Las tres unidades</th><td class="num">117</td><td class="num">97</td><td><span class="num">82,9&nbsp;%</span><span class="barra-pct" aria-hidden="true"><span style="--pct: 82.9"></span></span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <details class="detalle">
+            <summary>Ver el detalle de P-077J por equipo</summary>
+            <div class="tabla-envoltura" tabindex="0" role="region" aria-labelledby="cap-cumplimiento-equipos">
+              <table class="tabla tabla--compacta">
+                <caption id="cap-cumplimiento-equipos">Órdenes Preventivas de P-077J en 2026, por equipo.</caption>
+                <thead><tr><th scope="col">Equipo</th><th scope="col" class="num">Programadas</th><th scope="col" class="num">Ejecutadas</th><th scope="col" class="num">Cerradas</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Variador</th><td class="num">11</td><td class="num">9</td><td class="num">7</td></tr>
+                  <tr><th scope="row">Bomba (cuerpos de bomba)</th><td class="num">4</td><td class="num">4</td><td class="num">3</td></tr>
+                  <tr><th scope="row">Motor principal</th><td class="num">3</td><td class="num">3</td><td class="num">3</td></tr>
+                  <tr><th scope="row">Bomba de recirculación de aceite</th><td class="num">3</td><td class="num">3</td><td class="num">1</td></tr>
+                  <tr><th scope="row">Motor de la bomba de lubricación</th><td class="num">3</td><td class="num">3</td><td class="num">3</td></tr>
+                  <tr><th scope="row">Instrumentación</th><td class="num">3</td><td class="num">3</td><td class="num">1</td></tr>
+                  <tr><th scope="row">PLC y HMI</th><td class="num">3</td><td class="num">3</td><td class="num">3</td></tr>
+                  <tr><th scope="row">Transformador</th><td class="num">2</td><td class="num">2</td><td class="num">1</td></tr>
+                  <tr><th scope="row">Total</th><td class="num">32</td><td class="num">30</td><td class="num">22</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="fuente">De las dos órdenes del variador sin ejecutar, una se reprogramó en julio y la otra estaba programada para diciembre cuando se exportaron los datos.</p>
+          </details>
+
+          <ul class="reglas">
+            <li>Cumplimiento: órdenes ejecutadas ÷ órdenes programadas × 100. Una orden ejecutada no siempre está cerrada.</li>
+            <li>El indicador mide si se hizo la tarea, no si la tarea era la adecuada: un 93,8&nbsp;% de cumplimiento convivió en 2026 con la falla del variador de agosto y septiembre.</li>
+            <li>Las unidades gemelas solo se usan como comparación del programa; el análisis técnico del portafolio sigue siendo de P-077J.</li>
+          </ul>
+          <p class="fuente">Fuente: órdenes Preventivas de 2026 en SAP&nbsp;PM (<i>Registro de órdenes de mantenimiento preventivo</i>, 2026) <span class="etiqueta etiqueta--doc">Documentado</span>; cálculo del autor <span class="etiqueta etiqueta--cal">Cálculo</span>. Por confidencialidad, las unidades gemelas se identifican como A y B.</p>
         </div>
 
         <!-- Caso real: filtro de succión -->
@@ -2105,14 +2426,17 @@
               <tbody>
                 <tr><th scope="row">La corriente y el bus DC del variador aparecen en el HMI, pero no tienen datos en el historiador</th><td>T5 no puede usar la corriente, su variable principal, ni la relación potencia–caudal</td><td>M06, M07; requisito de integración</td></tr>
                 <tr><th scope="row">La vibración está rotulada en mm/s, pero los valores están en in/s</th><td>Un límite con la unidad equivocada quedaría 25 veces fuera de escala</td><td>M10</td></tr>
-                <tr><th scope="row">Dos canales de vibración adicionales tienen un valor constante; el HMI solo muestra tres puntos</th><td>Señales sin sensor que deben depurarse para no generar alertas falsas</td><td>M10, K8</td></tr>
+                <tr><th scope="row">Los dos canales de vibración de los cojinetes del motor están configurados en el PLC, con sus alarmas, pero no reciben una señal válida, y el PLC no marca el error</th><td>El motor pierde su detección más temprana de desalineación y daño de cojinetes; solo queda la temperatura, que reacciona tarde</td><td>M01, M04, K8</td></tr>
                 <tr><th scope="row">Unos 140 valores imposibles, como 3.276,6&nbsp;°F o caudal negativo</th><td>Deben filtrarse antes de calcular tendencias o alertas</td><td>M10, K8</td></tr>
+                <tr><th scope="row">El PLC no marca como error las señales fuera de rango</th><td>Una señal perdida pasa por un valor válido; es el origen de los valores imposibles del historiador</td><td>M10, K8</td></tr>
+                <tr><th scope="row">Cuatro estados de alarma permanecen activos porque su límite quedó en cero (filtro, succión de línea y lubricación)</th><td>Alarmas que siempre están activas se dejan de atender; deben configurarse o deshabilitarse</td><td>K8</td></tr>
+                <tr><th scope="row">Transmisores que miden la misma presión tienen límites de alarma distintos</th><td>La misma condición puede alarmar en un transmisor y no en el otro</td><td>M10, K8</td></tr>
                 <tr><th scope="row">El caudal está rotulado en miles de barriles, pero los valores están en barriles</th><td>Riesgo de error en reportes y en límites de alerta</td><td>M10</td></tr>
                 <tr><th scope="row">Seis pérdidas de comunicación con el PLC; la mayor, de 26&nbsp;minutos</th><td>Huecos en la tendencia que deben marcarse, no rellenarse</td><td>M09</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="fuente">Fuente: historiador de la unidad, julio a diciembre de 2026 (<i>Registro histórico de variables operacionales</i>, 2026); análisis del autor <span class="etiqueta etiqueta--cal">Cálculo</span>. Estos hallazgos respaldan el paso de validación del análisis de datos y la estrategia de validación de instrumentación para M10, que incluye la calibración y verificación periódica de los sensores de vibración (Su et al., 2025).</p>
+          <p class="fuente">Fuente: historiador de la unidad, julio a diciembre de 2026 (<i>Registro histórico de variables operacionales</i>, 2026), y configuración de alarmas del PLC (<i>Configuración de alarmas del PLC de la unidad P-077J</i>, 2026); análisis del autor <span class="etiqueta etiqueta--cal">Cálculo</span>. Estos hallazgos respaldan el paso de validación del análisis de datos y la estrategia de validación de instrumentación para M10, que incluye la calibración y verificación periódica de los sensores de vibración (Su et al., 2025).</p>
         </div>
 
         <!-- Escenario simulado -->
@@ -2200,7 +2524,7 @@
             </div>
           </figure>
           <ol class="hitos-escenario">
-            <li><strong>Semana 15 · Alerta.</strong> El índice cruza el nivel de alerta. El analista descarta una falla del sensor, confirma la tendencia con T3 y crea el aviso M1 sobre la cámara de empuje.</li>
+            <li><strong>Semana 15 · Alerta.</strong> El índice cruza el nivel de alerta. El Agente descarta una falla del sensor y prepara el aviso M1 sobre la cámara de empuje; el Supervisor de Mantenimiento confirma la tendencia con T3 y lo aprueba.</li>
             <li><strong>Semana 16 · Orden liberada.</strong> La orden se planifica con repuestos y recursos, y se programa en la siguiente parada.</li>
             <li><strong>Semana 18 · Intervención.</strong> Se corrige la causa y el índice vuelve a la línea base. Sin intervenir, la proyección habría cruzado el nivel de alarma en la semana 22.</li>
           </ol>
@@ -2227,7 +2551,7 @@
             </div>
             <div class="cifra">
               <span class="cifra__valor">3 → 1</span>
-              <span class="cifra__texto">Modos con NPR de 400 o más. Queda M09, que no depende del predictivo.</span>
+              <span class="cifra__texto">Modos con NPR de 400 o más. Queda M09, que no depende del Predictivo.</span>
               <span class="etiqueta etiqueta--esp">Esperado</span>
             </div>
             <div class="cifra">
@@ -2264,7 +2588,7 @@
 
           <div class="aviso">
             <span class="aviso__titulo">De dónde sale la reducción</span>
-            <p>Toda la reducción viene de la detección (D). La severidad y la ocurrencia no cambian: el predictivo no impide que la falla se inicie, permite actuar antes de que se vuelva funcional. Bajar la ocurrencia exige cerrar las causas raíz: el evento de 2025, la lubricación y la obsolescencia del variador.</p>
+            <p>Toda la reducción viene de la detección (D). La severidad y la ocurrencia no cambian: el Predictivo no impide que la falla se inicie, permite actuar antes de que se vuelva funcional. Bajar la ocurrencia exige cerrar las causas raíz: el evento de 2025, la lubricación y la obsolescencia del variador.</p>
           </div>
 
           <h4>Beneficios esperados</h4>
@@ -2299,6 +2623,7 @@
                 <li>El grado de aceite de la cámara de empuje no está confirmado; sin él no se fijan los límites de T2.</li>
                 <li>La red de control debe seguir separada de la red corporativa; la integración automática exige un diseño de seguridad.</li>
                 <li>La obsolescencia de las comunicaciones del variador no se resuelve con monitoreo.</li>
+                <li>SAP&nbsp;PM no refleja el motor ni el variador instalados, y solo registra el 19,7&nbsp;% de las horas planeadas y ningún costo real.</li>
               </ul>
             </div>
             <div class="tecnico">
@@ -2307,6 +2632,7 @@
                 <li>El historiador ya guarda 167 días de 25 variables: el primer costo es de análisis, no de sensores.</li>
                 <li>La presión diferencial del filtro ya permite pronosticar limpiezas.</li>
                 <li>La organización ya usa SAP&nbsp;PM con las clases de aviso M1, M2 y M3.</li>
+                <li>El Plan Preventivo ya incluye tareas de medición y verificación que pueden convertirse en documentos de medida, y el equipo de Mantenimiento ejecuta el 93,8&nbsp;% de lo programado.</li>
                 <li>El evento de 2025 deja un patrón real para la primera regla de correlación.</li>
               </ul>
             </div>
@@ -2330,7 +2656,7 @@
                 <tr><td class="col-num">4</td><th scope="row">Normalizar la lubricación</th><td>T2 con aceite ISO VG 22 en el motor; confirmar con el fabricante el grado de la cámara de empuje</td><td>K1</td></tr>
                 <tr><td class="col-num">5</td><th scope="row">Fortalecer el variador y la alimentación</th><td>T3 y T5 sobre el variador, la celda y la ventilación</td><td>K3, K9</td></tr>
                 <tr><td class="col-num">6</td><th scope="row">Validar la instrumentación y la lógica</th><td>Estrategia de validación para M10 y descarte de falsas alarmas</td><td>K8</td></tr>
-                <tr><td class="col-num">7</td><th scope="row">Gestionar la obsolescencia</th><td>Plan de migración de comunicaciones para M09, fuera del predictivo</td><td>K9, K11</td></tr>
+                <tr><td class="col-num">7</td><th scope="row">Gestionar la obsolescencia</th><td>Completar la actualización del sistema de comunicaciones para M09, que se está concretando con el proveedor, fuera del Predictivo</td><td>K9, K11</td></tr>
                 <tr><td class="col-num">8</td><th scope="row">Asegurar los repuestos críticos</th><td>Listas de materiales asociadas a los equipos en SAP&nbsp;PM</td><td>K11</td></tr>
                 <tr><td class="col-num">9</td><th scope="row">Demostrar la redundancia</th><td>Estudio hidráulico y prueba documentada; fuera del alcance de este plan</td><td>—</td></tr>
                 <tr><td class="col-num">10</td><th scope="row">Mejorar los datos de confiabilidad</th><td>Catálogos de falla en los avisos: modo, causa y tiempo fuera</td><td>K7, K10, K11</td></tr>
@@ -2342,8 +2668,10 @@
           <ol class="proceso">
             <li><strong>Medir desde el primer mes</strong>Registrar los doce indicadores desde el inicio para construir la línea base, aunque los primeros valores sean incompletos.</li>
             <li><strong>Recalificar con evidencia</strong>Revisar el FMEA en los meses 6 y 12 con los datos de SAP&nbsp;PM y ajustar la ocurrencia y la detección.</li>
-            <li><strong>Mantener la validación humana</strong>Conservar la revisión del analista antes de cada aviso hasta que la tasa de falsas alarmas (K8) sea estable.</li>
+            <li><strong>Mantener la validación humana</strong>Conservar la aprobación humana de cada aviso preparado por el Agente hasta que la tasa de falsas alarmas (K8) sea estable.</li>
             <li><strong>Escalar por etapas</strong>Pasar a la carga programada solo después de cerrar el piloto con el registro asistido.</li>
+            <li><strong>Depurar SAP&nbsp;PM antes del piloto</strong>Actualizar los datos maestros del motor y del variador, y exigir que cada orden se cierre con sus horas reales, para que K7, K11 y K12 tengan datos con los cuales calcularse. El Agente de IA consolida los partes de los Técnicos de Mantenimiento para lograrlo <span class="etiqueta etiqueta--esp">Esperado</span>.</li>
+            <li><strong>Recuperar la vibración del motor y depurar las alarmas</strong>Restablecer los dos canales de vibración de los cojinetes del motor, configurar o deshabilitar los límites que quedaron en cero, unificar los límites de los transmisores redundantes, activar la detección de señal inválida y confirmar con el fabricante los límites de temperatura del motor. Se sigue con K8.</li>
           </ol>
         </div>
 
@@ -2356,8 +2684,9 @@
             <li>No hay disponibilidad, MTBF ni MTTR históricos; las metas de K9 a K12 dependen de construir esa línea base. El historiador cubre 167 días y no clasifica las paradas.</li>
             <li>El escenario de vibración es simulado: ilustra el método, no el comportamiento de la unidad.</li>
             <li>Las metas y los beneficios son esperados, no resultados obtenidos.</li>
-            <li>La criticidad del activo es una propuesta pendiente de validación con la matriz de riesgo corporativa.</li>
+            <li>La valoración con la matriz RAM corporativa es preliminar y no reemplaza la validación formal de la gestión de riesgos: la consecuencia depende del respaldo efectivo y de la producción diferida, que no están documentados, y la probabilidad se apoya en solo dos eventos.</li>
             <li>Los códigos de transacción de SAP&nbsp;PM son de referencia y deben verificarse en el sistema de la organización.</li>
+            <li>El Agente de IA depende de la calidad de los datos y puede equivocarse; por eso cada aviso pasa por aprobación humana y K8 mide sus falsas alarmas. Su configuración y su plataforma no se publican.</li>
           </ul>
           <p class="fuente">Fuente de la sección: análisis de criticidad del activo (<i>Análisis de criticidad</i>, 2026), registro fotográfico del autor (Chavez Sandoval, 2026) y elaboración propia.</p>
         </div>
@@ -2378,6 +2707,7 @@
           <li><i>Análisis de criticidad de la unidad de inyección P-077J</i> [Documento técnico interno no publicado]. (2026).</li>
           <li>Anthropic. (2026). <i>Claude</i> (versión Opus 5.5) [Modelo de lenguaje grande]. <a href="https://claude.ai">https://claude.ai</a></li>
           <li>Chavez Sandoval, J. A. (2026). <i>Registro fotográfico de la unidad de inyección P-077J</i> [Fotografías no publicadas].</li>
+          <li><i>Configuración de alarmas del PLC de la unidad P-077J</i> [Datos de configuración no publicados]. (2026).</li>
           <li>Chokelarb, W., Sriprom, P., Permana, L., y Assawasaengrat, P. (2024). Assessment of overall remaining useful life of lubricants by integrating oil quality and performance. <i>Heliyon</i>, <i>10</i>(18), Artículo e37486. <a href="https://doi.org/10.1016/j.heliyon.2024.e37486">https://doi.org/10.1016/j.heliyon.2024.e37486</a></li>
           <li>Chu, T., Nguyen, T., Yoo, H., y Wang, J. (2024). A review of vibration analysis and its applications. <i>Heliyon</i>, <i>10</i>(5), Artículo e26282. <a href="https://doi.org/10.1016/j.heliyon.2024.e26282">https://doi.org/10.1016/j.heliyon.2024.e26282</a></li>
           <li>Fluke Corporation. (2005). <i>Guía de aplicaciones de la termografía en mantenimiento industrial</i> (Pub. 10999-spa). <a href="https://content.fluke.com/pdf/Eloqua-PDFs/10999-spa-01-A.pdf">https://content.fluke.com/pdf/Eloqua-PDFs/10999-spa-01-A.pdf</a></li>
@@ -2395,9 +2725,10 @@
           <li>International Organization for Standardization. (2026a). <i>Condition monitoring and diagnostics of machine systems — Ultrasound — General requirements, guidelines, procedures and validation</i> (ISO 29821:2026). <a href="https://www.iso.org/standard/88266.html">https://www.iso.org/standard/88266.html</a></li>
           <li>International Organization for Standardization. (2026b). <i>Mechanical vibration — Measurement and evaluation of machine vibration — Part 3: Industrial machines with operating speeds between 120 r/min and 30 000 r/min</i> (ISO 20816-3:2026). <a href="https://www.iso.org/standard/89922.html">https://www.iso.org/standard/89922.html</a></li>
           <li>Mais, J. (2002). <i>Spectrum analysis: The key features of analyzing spectra</i> (CM5118 EN). SKF USA Inc. <a href="https://cdn.skfmediahub.skf.com/api/public/0901d1968024acef/pdf_preview_medium/0901d1968024acef_pdf_preview_medium.pdf">https://cdn.skfmediahub.skf.com/api/public/0901d1968024acef/pdf_preview_medium/0901d1968024acef_pdf_preview_medium.pdf</a></li>
+          <li><i>Matriz de valoración de riesgos corporativa</i> [Documento interno no publicado]. (2024).</li>
           <li>Mohd Ghazali, M. H., y Rahiman, W. (2021). Vibration analysis for machine monitoring and diagnosis: A systematic review. <i>Shock and Vibration</i>, <i>2021</i>, Artículo 9469318. <a href="https://doi.org/10.1155/2021/9469318">https://doi.org/10.1155/2021/9469318</a></li>
+          <li><i>Registro de órdenes de mantenimiento preventivo de las unidades de inyección, 2026</i> [Conjunto de datos no publicado]. (2026).</li>
           <li><i>Registro histórico de variables operacionales de la unidad P-077J, julio a diciembre de 2026</i> [Conjunto de datos no publicado]. (2026).</li>
-          <li>SAP SE. (s.&nbsp;f.). <i>Strategy</i>. Recuperado el 15 de diciembre de 2026, de <a href="https://support.sap.com/en/offerings-programs/strategy.html">https://support.sap.com/en/offerings-programs/strategy.html</a></li>
           <li>Su, X., Liu, J., Xu, J., y Chen, P. (2025). Recent advances on vibration sensors and calibration methods for the operation and maintenance of mechanical equipment. <i>Measurement Science Review</i>, <i>25</i>(3), 122–133. <a href="https://doi.org/10.2478/msr-2025-0015">https://doi.org/10.2478/msr-2025-0015</a></li>
           <li>Universidad Santo Tomás. (2026). <i>Actividad 3.1: Portafolio "Plan de Mantenimiento Predictivo e integración con un Sistema EAM"</i> [Guía de actividad, Gerencia de Mantenimiento]. Especialización en Gerencia de Mantenimiento y Gestión de Activos, sede Tunja.</li>
           <li>Zhu, X., Zhong, C., y Zhe, J. (2017). Lubricating oil conditioning sensors for online machine health monitoring – A review. <i>Tribology International</i>, <i>109</i>, 473–484. <a href="https://doi.org/10.1016/j.triboint.2017.01.015">https://doi.org/10.1016/j.triboint.2017.01.015</a></li>

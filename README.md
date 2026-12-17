@@ -15,6 +15,7 @@ Portafolio académico en formato de sitio web de una sola página (*One Page*). 
 | Docente | Dr. Óscar Rodolfo Bohórquez Becerra |
 | Estudiante | James Alirio Chavez Sandoval |
 | Fecha | Diciembre de 2026 |
+| Versión | 1.1 · 17 de diciembre de 2026 |
 
 ## Contenido del sitio
 
@@ -81,6 +82,15 @@ Antes de cada publicación:
 - **Datos.** No se publican datos sin su etiqueta de evidencia. Los escenarios simulados y los resultados esperados deben seguir marcados como tales.
 - **Estilo.** La paleta y los componentes están definidos como variables al inicio de `css/styles.css`. La hoja de impresión (`@media print`) permite guardar el sitio como PDF desde el navegador.
 - **Accesibilidad.** Mantener el contraste AA, el foco visible, los textos alternativos y la estructura de encabezados.
+
+## Versiones
+
+La versión aparece en la portada, después de la fecha. Un cambio de contenido o de estilo sube el segundo número (1.1, 1.2…); una reestructuración del sitio sube el primero (2.0).
+
+| Versión | Fecha | Cambios principales |
+|---|---|---|
+| 1.0 | 15 de diciembre de 2026 | Primera publicación |
+| 1.1 | 17 de diciembre de 2026 | Valoración con la matriz RAM corporativa; respaldo cuantitativo del cambio al Predictivo; comparación entre las alarmas del PLC y la alerta predictiva; integración del Agente de IA en el flujo con SAP PM; ajustes de redacción y de estilo |
 
 ## Uso de inteligencia artificial generativa
 
